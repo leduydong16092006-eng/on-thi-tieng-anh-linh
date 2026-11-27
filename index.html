@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Ôn Thi &amp; Theo Dõi Tiến Độ Tiếng Anh (Đề Cương 9 Dạng)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --target-size: 24px;
+
+      --bg-light: #f4f7fb;
+      --surface-light: #ffffff;
+      --surface-alt-light: #eef2f9;
+      --text-light: #0f172a;
+      --text-muted-light: #475569;
+      --border-light: #94a3b8;
+      --border-subtle-light: #cbd5e1;
+      --accent-light: #1d4ed8;
+      --accent-hover-light: #1e40af;
+      --accent-text-light: #ffffff;
+      --accent-soft-light: #dbeafe;
+      --ok-bg-light: #ecfdf5;
+      --ok-border-light: #047857;
+      --ok-text-light: #065f46;
+      --bad-bg-light: #fef2f2;
+      --bad-border-light: #b91c1c;
+      --bad-text-light: #991b1b;
+      --warn-bg-light: #fffbeb;
+      --warn-border-light: #b45309;
+      --warn-text-light: #92400e;
+      --focus-light: #be123c;
+
+      --bg-dark: #090e1a;
+      --surface-dark: #111827;
+      --surface-alt-dark: #1e293b;
+      --text-dark: #f8fafc;
+      --text-muted-dark: #cbd5e1;
+      --border-dark: #64748b;
+      --border-subtle-dark: #334155;
+      --accent-dark: #60a5fa;
+      --accent-hover-dark: #93c5fd;
+      --accent-text-dark: #090e1a;
+      --accent-soft-dark: #1e3a8a;
+      --ok-bg-dark: #052e16;
+      --ok-border-dark: #34d399;
+      --ok-text-dark: #a7f3d0;
+      --bad-bg-dark: #450a0a;
+      --bad-border-dark: #f87171;
+      --bad-text-dark: #fecaca;
+      --warn-bg-dark: #451a03;
+      --warn-border-dark: #fbbf24;
+      --warn-text-dark: #fde68a;
+      --focus-dark: #fb7185;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-alt: var(--surface-alt-light);
+      --text: var(--text-light);
+      --text-muted: var(--text-muted-light);
+      --border: var(--border-light);
+      --border-subtle: var(--border-subtle-light);
+      --accent: var(--accent-light);
+      --accent-hover: var(--accent-hover-light);
+      --accent-text: var(--accent-text-light);
+      --accent-soft: var(--accent-soft-light);
+      --ok-bg: var(--ok-bg-light);
+      --ok-border: var(--ok-border-light);
+      --ok-text: var(--ok-text-light);
+      --bad-bg: var(--bad-bg-light);
+      --bad-border: var(--bad-border-light);
+      --bad-text: var(--bad-text-light);
+      --warn-bg: var(--warn-bg-light);
+      --warn-border: var(--warn-border-light);
+      --warn-text: var(--warn-text-light);
+      --focus: var(--focus-light);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-alt: var(--surface-alt-dark);
+        --text: var(--text-dark);
+        --text-muted: var(--text-muted-dark);
+        --border: var(--border-dark);
+        --border-subtle: var(--border-subtle-dark);
+        --accent: var(--accent-dark);
+        --accent-hover: var(--accent-hover-dark);
+        --accent-text: var(--accent-text-dark);
+        --accent-soft: var(--accent-soft-dark);
+        --ok-bg: var(--ok-bg-dark);
+        --ok-border: var(--ok-border-dark);
+        --ok-text: var(--ok-text-dark);
+        --bad-bg: var(--bad-bg-dark);
+        --bad-border: var(--bad-border-dark);
+        --bad-text: var(--bad-text-dark);
+        --warn-bg: var(--warn-bg-dark);
+        --warn-border: var(--warn-border-dark);
+        --warn-text: var(--warn-text-dark);
+        --focus: var(--focus-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-hover: light-dark(var(--accent-hover-light), var(--accent-hover-dark));
+        --accent-text: light-dark(var(--accent-text-light), var(--accent-text-dark));
+        --accent-soft: light-dark(var(--accent-soft-light), var(--accent-soft-dark));
+        --ok-bg: light-dark(var(--ok-bg-light), var(--ok-bg-dark));
+        --ok-border: light-dark(var(--ok-border-light), var(--ok-border-dark));
+        --ok-text: light-dark(var(--ok-text-light), var(--ok-text-dark));
+        --bad-bg: light-dark(var(--bad-bg-light), var(--bad-bg-dark));
+        --bad-border: light-dark(var(--bad-border-light), var(--bad-border-dark));
+        --bad-text: light-dark(var(--bad-text-light), var(--bad-text-dark));
+        --warn-bg: light-dark(var(--warn-bg-light), var(--warn-bg-dark));
+        --warn-border: light-dark(var(--warn-border-light), var(--warn-border-dark));
+        --warn-text: light-dark(var(--warn-text-light), var(--warn-text-dark));
+        --focus: light-dark(var(--focus-light), var(--focus-dark));
+      }
+    }
+
+    @media (pointer: coarse) {
+      :root { --target-size: 44px; }
+    }
+
+    :root { accent-color: var(--accent); }
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 1rem 1rem 2.5rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+
+    .skip-link:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+    .skip-link:focus {
+      position: fixed; top: 0.75rem; left: 0.75rem; z-index: 200;
+      padding: 0.55rem 0.9rem; background: var(--accent); color: var(--accent-text);
+      border-radius: 0.5rem; font-weight: 700; text-decoration: none;
+    }
+    .visually-hidden {
+      position: absolute !important; clip-path: inset(50%) !important;
+      overflow: hidden !important; width: 1px !important; height: 1px !important;
+      margin: -1px !important; padding: 0 !important; border: 0 !important; white-space: nowrap !important;
+    }
+
+    :where(a:any-link, button, summary, input, textarea, select):focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .shell {
+      max-inline-size: 66rem;
+      margin-inline: auto;
+      container: app-shell / inline-size;
+    }
+
+    .page-header {
+      background: var(--surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.15rem 1.4rem;
+      margin-block-end: 0.9rem;
+    }
+    .eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent);
+      margin-block-end: 0.25rem;
+    }
+    h1 { margin: 0 0 0.25rem; font-size: clamp(1.35rem, 2.4vw, 1.85rem); line-height: 1.25; text-wrap: balance; }
+    h2 { margin: 0 0 0.65rem; font-size: 1.15rem; line-height: 1.3; text-wrap: balance; }
+    h3 { margin: 0 0 0.45rem; font-size: 1rem; line-height: 1.35; text-wrap: balance; }
+    p, li { text-wrap: pretty; }
+    .subtitle { margin: 0; color: var(--text-muted); font-size: 0.93rem; }
+
+    /* Tabs (single row, scrollable per tabs guide) */
+    .tablist {
+      display: flex;
+      overflow-x: auto;
+      gap: 0.25rem;
+      background: var(--surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 0.85rem;
+      padding: 0.35rem 0.5rem;
+      margin-block-end: 0.9rem;
+      scroll-snap-type: inline proximity;
+    }
+    [role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      min-block-size: max(var(--target-size), 2.6rem);
+      padding: 0.45rem 0.95rem;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.93rem;
+      font-weight: 700;
+      border-radius: 0.55rem;
+      cursor: pointer;
+    }
+    [role="tab"][aria-selected="true"] {
+      color: var(--accent);
+      background: var(--surface-alt);
+    }
+    [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0.4rem 0.1rem;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    .panel-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.15rem 1.3rem;
+      margin-block-end: 0.9rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    button.btn, a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      min-block-size: var(--target-size);
+      min-inline-size: var(--target-size);
+      padding: 0.48rem 0.9rem;
+      border-radius: 0.65rem;
+      border: 1.5px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      text-decoration: none;
+    }
+    button.btn:hover:not(:disabled) { border-color: var(--accent); }
+    button.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    button.btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+    }
+    button.btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    button.btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+    }
+
+    input[type="text"], input[type="url"], select, textarea {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: max(var(--target-size), 2.75rem);
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.6rem;
+      border: 1.5px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      inline-size: 100%;
+    }
+    textarea { min-block-size: 9.5rem; resize: vertical; line-height: 1.55; }
+    label { display: block; font-weight: 700; font-size: 0.9rem; margin-block-end: 0.25rem; }
+
+    /* Progress bars per progress guide (no grouping -webkit- and -moz-) */
+    progress {
+      appearance: none;
+      border: 0 solid;
+      overflow: clip;
+      inline-size: 100%;
+      block-size: 0.7rem;
+      border-radius: 1e5px;
+      background: var(--surface-alt);
+      --bar-fill: var(--accent);
+    }
+    progress.is-ok { --bar-fill: var(--ok-border); }
+    progress.is-warn { --bar-fill: var(--warn-border); }
+    progress.is-bad { --bar-fill: var(--bad-border); }
+    progress::-webkit-progress-bar { background: transparent; }
+    progress::-webkit-progress-value {
+      background: var(--bar-fill);
+      border-radius: 1e5px;
+      transition: inline-size 0.3s;
+    }
+    progress::-moz-progress-bar {
+      background: var(--bar-fill);
+      border-radius: 1e5px;
+      transition: inline-size 0.3s;
+    }
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.7rem;
+    }
+    @container app-shell (inline-size > 40rem) {
+      .skill-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .skill-card {
+      padding: 0.75rem 0.9rem;
+      border-radius: 0.75rem;
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-alt);
+    }
+    .skill-head {
+      display: flex; justify-content: space-between; gap: 0.5rem;
+      font-size: 0.9rem; font-weight: 700; margin-block-end: 0.35rem;
+    }
+
+    .passage-box {
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border-subtle);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 0.75rem;
+      padding: 0.85rem 1rem;
+      margin-block-end: 0.95rem;
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+
+    .q-card {
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 0.85rem;
+      padding: 0.95rem 1.05rem;
+      margin-block-end: 0.85rem;
+      background: var(--surface);
+    }
+    .q-meta {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem;
+      font-size: 0.82rem; font-weight: 700; color: var(--accent); margin-block-end: 0.4rem;
+    }
+    .q-prompt { font-weight: 700; font-size: 1.02rem; margin: 0 0 0.7rem; }
+
+    .opts-grid { display: grid; gap: 0.5rem; }
+    .opt-btn {
+      display: flex; align-items: flex-start; gap: 0.65rem;
+      inline-size: 100%; text-align: left;
+      padding: 0.65rem 0.85rem;
+      min-block-size: max(var(--target-size), 2.75rem);
+      border-radius: 0.65rem;
+      border: 1.5px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-family: inherit; font-size: 0.95rem; cursor: pointer;
+    }
+    .opt-letter {
+      display: inline-flex; align-items: center; justify-content: center;
+      inline-size: 1.65rem; block-size: 1.65rem; border-radius: 0.4rem;
+      background: var(--surface); border: 1.5px solid var(--border);
+      font-weight: 800; font-size: 0.84rem; flex-shrink: 0;
+    }
+    .opt-body { flex: 1; min-inline-size: 0; }
+    .opt-state { font-weight: 800; font-size: 0.84rem; flex-shrink: 0; align-self: center; }
+
+    .opt-btn.is-selected { background: var(--accent-soft); border-color: var(--accent); }
+    .opt-btn.is-selected .opt-letter { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+    .opt-btn.is-correct { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+    .opt-btn.is-correct .opt-letter { background: var(--ok-border); color: #fff; border-color: var(--ok-border); }
+    .opt-btn.is-wrong { background: var(--bad-bg); border-color: var(--bad-border); color: var(--bad-text); }
+    .opt-btn.is-wrong .opt-letter { background: var(--bad-border); color: #fff; border-color: var(--bad-border); }
+
+    .exp-box {
+      margin-block-start: 0.65rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 0.6rem;
+      font-size: 0.9rem;
+      border-inline-start: 4px solid var(--accent);
+      background: var(--surface-alt);
+    }
+    .exp-box.is-correct { border-inline-start-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); }
+    .exp-box.is-wrong { border-inline-start-color: var(--bad-border); background: var(--bad-bg); color: var(--bad-text); }
+
+    .badge {
+      display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 800; border: 1px solid currentColor;
+    }
+    .badge.is-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge.is-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge.is-bad { background: var(--bad-bg); color: var(--bad-text); }
+
+    .report-box {
+      background: var(--warn-bg);
+      border: 1.5px solid var(--warn-border);
+      color: var(--text);
+      border-radius: 0.85rem;
+      padding: 0.9rem 1rem;
+      margin-block-end: 0.9rem;
+    }
+
+    .transform-row {
+      display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+      margin-block-end: 0.5rem;
+    }
+    .transform-input {
+      max-inline-size: 20rem;
+    }
+
+    .checklist { margin: 0.5rem 0; padding-inline-start: 1.2rem; font-size: 0.9rem; }
+    .sample-pre {
+      white-space: pre-wrap; font-family: inherit;
+      background: var(--surface-alt); padding: 0.75rem; border-radius: 0.6rem;
+      border: 1px solid var(--border-subtle); font-size: 0.9rem;
+    }
+
+    .page-footer {
+      text-align: center; font-size: 0.84rem; color: var(--text-muted); margin-block-start: 1.25rem;
+    }
+
+    @media (forced-colors: active) {
+      .page-header, .tablist, .panel-box, .q-card, .opt-btn, button.btn, .skill-card {
+        border: 2px solid ButtonText;
+      }
+      .opt-btn.is-correct { border: 3px solid Highlight; }
+      .opt-btn.is-wrong { border: 3px dashed Highlight; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <a href="#main-content" class="skip-link">Chuyển thẳng tới nội dung chính</a>
+
+    <header class="page-header">
+      <span class="eyebrow">Đề Cương Ôn Tập Tiếng Anh (9 Dạng Bài) • Kiểm Tra &amp; Kèm Cặp</span>
+      <h1>Kiểm Tra Trình Độ &amp; Theo Dõi Tiến Độ Học Tập</h1>
+      <p class="subtitle">Công cụ dành cho <strong>Linh</strong> (chẩn đoán lỗ hổng &amp; luyện theo 9 dạng trong đề cương) và <strong>Người kèm</strong> (xem báo cáo lỗi sai chi tiết qua 1 đường link).</p>
+    </header>
+
+    <div id="tablist" class="tablist" role="tablist" aria-label="Các chức năng chính">
+      <button type="button" role="tab" id="tab-diag" aria-selected="true">1. Test Chẩn Đoán (Tìm lỗ hổng)</button>
+      <button type="button" role="tab" id="tab-practice" aria-selected="false">2. Luyện Đủ 9 Dạng Đề Cương</button>
+      <button type="button" role="tab" id="tab-tutor" aria-selected="false">3. Góc Người Kèm (Theo dõi)</button>
+    </div>
+
+    <main id="main-content" tabindex="-1">
+      <div id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- TAB 1: DIAGNOSTIC TEST -->
+      <section id="panel-diag" role="tabpanel" aria-labelledby="tab-diag" tabindex="0">
+        <div class="panel-box">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.75rem; align-items:center;">
+            <div>
+              <h2>Bài Test Chẩn Đoán Nhanh (24 Câu Trắc Nghiệm + 4 Câu Viết Lại Câu)</h2>
+              <p class="subtitle">Làm 1 lượt đủ cả Dạng 1→8 (~15–20 phút) để hệ thống đo chính xác Linh đang vững hay hổng ở mảng nào.</p>
+            </div>
+            <div class="toolbar">
+              <button type="button" class="btn btn-primary" id="btn-diag-submit">Nộp bài &amp; Phân tích</button>
+              <button type="button" class="btn" id="btn-diag-reset">Làm lại bài chẩn đoán</button>
+            </div>
+          </div>
+          <div style="margin-block-start:0.8rem;">
+            <label for="diag-progress-bar" id="diag-progress-label">Tiến độ bài chẩn đoán: 0 / 28 câu</label>
+            <progress id="diag-progress-bar" max="28" value="0"></progress>
+          </div>
+        </div>
+
+        <div id="diag-result-box" class="panel-box" hidden tabindex="-1">
+          <h2>Kết Quả Chẩn Đoán Lỗ Hổng Kiến Thức</h2>
+          <p id="diag-overall-text" style="font-weight:700; font-size:1.08rem; margin:0 0 0.75rem;"></p>
+          <div id="diag-skill-grid" class="skill-grid"></div>
+          <div class="report-box" style="margin-block-start:0.9rem;">
+            <strong>Gửi kết quả này cho Người kèm để theo dõi:</strong>
+            <p style="margin:0.3rem 0 0.6rem; font-size:0.9rem;">Bấm nút dưới đây để chép đường link báo cáo (hoặc gửi qua Zalo), người kèm bấm vào là thấy ngay điểm từng dạng và từng câu làm sai của Linh.</p>
+            <div class="toolbar">
+              <button type="button" class="btn btn-primary" id="btn-copy-diag-report">Copy Link Báo Cáo Gửi Người Kèm</button>
+              <span id="diag-copy-msg" style="font-size:0.88rem; font-weight:700;"></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="diag-questions-wrap"></div>
+      </section>
+
+      <!-- TAB 2: PRACTICE BY PART 1-9 -->
+      <section id="panel-practice" role="tabpanel" aria-labelledby="tab-practice" hidden>
+        <div class="panel-box">
+          <h2>Luyện Chuyên Sâu Từng Dạng Trong Đề Cương (Dạng 1 → Dạng 9)</h2>
+          <p class="subtitle" style="margin-block-end:0.75rem;">Hổng phần nào ở bài chẩn đoán thì bấm chọn đúng Dạng đó để ôn dứt điểm.</p>
+          <div class="toolbar" role="group" aria-label="Chọn dạng bài tập">
+            <button type="button" class="btn part-btn" data-part="1" aria-pressed="true">Dạng 1: Phát âm (12)</button>
+            <button type="button" class="btn part-btn" data-part="2" aria-pressed="false">Dạng 2: Trọng âm (12)</button>
+            <button type="button" class="btn part-btn" data-part="3" aria-pressed="false">Dạng 3: Giao tiếp (10)</button>
+            <button type="button" class="btn part-btn" data-part="4" aria-pressed="false">Dạng 4: Ngữ pháp–TV (48)</button>
+            <button type="button" class="btn part-btn" data-part="5" aria-pressed="false">Dạng 5: Đọc điền từ (22)</button>
+            <button type="button" class="btn part-btn" data-part="6" aria-pressed="false">Dạng 6: Đọc hiểu MCQ (11)</button>
+            <button type="button" class="btn part-btn" data-part="7" aria-pressed="false">Dạng 7: True/False/DS (17)</button>
+            <button type="button" class="btn part-btn" data-part="8" aria-pressed="false">Dạng 8: Viết lại câu (20)</button>
+            <button type="button" class="btn part-btn" data-part="9" aria-pressed="false">Dạng 9: Viết thư 100 từ (5)</button>
+          </div>
+          <div class="toolbar" style="margin-block-start:0.75rem; justify-content:space-between;">
+            <span id="practice-stats" style="font-weight:700; font-size:0.92rem;"></span>
+            <div class="toolbar">
+              <button type="button" class="btn btn-primary" id="btn-copy-part-report">Copy Link Kết Quả Phần Này</button>
+              <button type="button" class="btn" id="btn-reset-part">Làm lại phần này</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="practice-wrap"></div>
+      </section>
+
+      <!-- TAB 3: TUTOR DASHBOARD -->
+      <section id="panel-tutor" role="tabpanel" aria-labelledby="tab-tutor" hidden>
+        <div id="tutor-incoming-report" class="panel-box" hidden>
+          <span class="badge is-warn">Báo cáo vừa nhận từ Linh</span>
+          <h2 id="tutor-report-title" style="margin-block-start:0.4rem;">Chi tiết bài làm</h2>
+          <p id="tutor-report-meta" class="subtitle" style="margin-block-end:0.75rem;"></p>
+          <div id="tutor-skill-grid" class="skill-grid" style="margin-block-end:0.9rem;"></div>
+          <div id="tutor-advice-box" class="report-box"></div>
+          <h3>Danh sách các câu Linh làm sai / chưa đạt</h3>
+          <div id="tutor-wrong-list"></div>
+          <div id="tutor-writing-box" hidden style="margin-block-start:0.9rem;">
+            <h3>Bài viết Dạng 9 của Linh</h3>
+            <pre id="tutor-writing-text" class="sample-pre"></pre>
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <h2>Lịch Sử Tiến Độ Các Buổi Đã Lưu Trên Máy Này</h2>
+          <p class="subtitle" style="margin-block-end:0.75rem;">Mỗi khi Linh nộp bài trên máy này, hoặc khi bạn mở một đường link báo cáo <code>?report=...</code> Linh gửi, kết quả sẽ tự lưu vào danh sách bên dưới để theo dõi sự tiến bộ.</p>
+          <div class="toolbar" style="margin-block-end:0.75rem;">
+            <button type="button" class="btn" id="btn-load-local-summary">Xem tổng hợp hiện tại trên máy này</button>
+            <button type="button" class="btn" id="btn-clear-history">Xóa lịch sử đã lưu</button>
+          </div>
+          <div id="tutor-history-list"></div>
+        </div>
+
+        <div class="panel-box">
+          <h2>Lộ Trình Kèm Linh Theo Đề Cương (4 Bước Thực Chiến)</h2>
+          <ol style="margin:0; padding-inline-start:1.25rem; display:grid; gap:0.5rem;">
+            <li><strong>Bước 1 — Chẩn đoán đầu vào (Buổi 1, 20 phút):</strong> Cho Linh làm hết <em>Tab 1 (Test Chẩn Đoán)</em> không tra cứu. Nhìn bảng % từng kỹ năng để khoanh vùng 2–3 mảng dưới 60% (thường sinh viên hay hổng nhất ở: <em>Trọng âm – Ngữ pháp chia thì/điều kiện/bị động – Đọc hiểu Doesn't say – Viết lại câu</em>).</li>
+            <li><strong>Bước 2 — Lấp lỗ hổng nền tảng (Buổi 2–3):</strong> Luyện dứt điểm các mảng yếu ở <em>Tab 2</em> theo nguyên tắc "1 dạng 1 buổi": Phát âm &amp; Trọng âm (học quy tắc đuôi <code>-s/-es</code>, <code>-tion/-ic</code>), Ngữ pháp (5 chuyên đề cốt lõi trong Dạng 4), và 10 công thức vàng của Dạng 8.</li>
+            <li><strong>Bước 3 — Luyện kỹ năng Đọc (Buổi 4):</strong> Dạy Linh mẹo khoanh vùng từ khóa cho <em>Dạng 5 (Cloze)</em> và phân biệt rõ <strong>False</strong> (sai hẳn thông tin bài đọc) với <strong>Doesn't say</strong> (bài không nhắc tới) ở <em>Dạng 7</em>.</li>
+            <li><strong>Bước 4 — Chốt 5 bài Viết Dạng 9 &amp; Thi thử lại (Buổi 5):</strong> Cho Linh gõ từng đề Dạng 9 trên web để kiểm tra đủ 90–120 từ và đủ ý hỏi trong thư, sau đó làm lại Test Chẩn Đoán hoặc làm đủ các phần để so sánh tiến bộ.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      Bám sát 13 trang Đề cương Tiếng Anh (Dạng 1 → Dạng 9) • Dữ liệu chạy ngoại tuyến &amp; chia sẻ báo cáo qua link không cần máy chủ
+    </footer>
+  </div>
+
+  <script>
+    const BANK = {"mcq": [{"id": "d1-1", "part": 1, "num": "1", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": true, "q": "A. <u>u</u>niversity   B. st<u>u</u>dent   C. <u>u</u>nimportant   D. <u>u</u>niform", "opts": ["university", "student", "unimportant", "uniform"], "ans": 2, "exp": "'unimportant' phát âm /ʌ/, còn university, student, uniform phát âm /juː/."}, {"id": "d1-2", "part": 1, "num": "2", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": true, "q": "A. e<u>igh</u>t   B. he<u>igh</u>t   C. we<u>igh</u>t   D. h<u>a</u>te", "opts": ["eight", "height", "weight", "hate"], "ans": 1, "exp": "'height' phát âm /aɪ/; eight, weight, hate phát âm /eɪ/."}, {"id": "d1-3", "part": 1, "num": "3", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": true, "q": "A. <u>ch</u>ange   B. <u>ch</u>ef   C. <u>ch</u>ief   D. <u>ch</u>air", "opts": ["change", "chef", "chief", "chair"], "ans": 1, "exp": "'chef' phát âm /ʃ/ (từ gốc Pháp); change, chief, chair phát âm /tʃ/."}, {"id": "d1-4", "part": 1, "num": "4", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": true, "q": "A. match<u>es</u>   B. watch<u>es</u>   C. kniv<u>es</u>   D. devic<u>es</u>", "opts": ["matches", "watches", "knives", "devices"], "ans": 2, "exp": "'knives' tận cùng /v/ nên -s đọc là /z/; các từ còn lại đọc là /ɪz/."}, {"id": "d1-5", "part": 1, "num": "5", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. devic<u>es</u>   B. box<u>es</u>   C. kniv<u>es</u>   D. match<u>es</u>", "opts": ["devices", "boxes", "knives", "matches"], "ans": 2, "exp": "'knives' đọc đuôi /z/; devices, boxes, matches đọc đuôi /ɪz/."}, {"id": "d1-6", "part": 1, "num": "6", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. make<u>s</u>   B. photograph<u>s</u>   C. photo<u>s</u>   D. biscuit<u>s</u>", "opts": ["makes", "photographs", "photos", "biscuits"], "ans": 2, "exp": "'photos' tận cùng nguyên âm /əʊ/ nên -s đọc là /z/; makes, photographs, biscuits đọc là /s/."}, {"id": "d1-7", "part": 1, "num": "7", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. st<u>u</u>ntwomen   B. l<u>u</u>cky   C. str<u>u</u>cture   D. ref<u>u</u>se", "opts": ["stuntwomen", "lucky", "structure", "refuse"], "ans": 3, "exp": "'refuse' có chữ u đọc là /juː/; stuntwomen, lucky, structure đọc là /ʌ/."}, {"id": "d1-8", "part": 1, "num": "8", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. photo<u>s</u>   B. photograph<u>s</u>   C. make<u>s</u>   D. biscuit<u>s</u>", "opts": ["photos", "photographs", "makes", "biscuits"], "ans": 0, "exp": "'photos' đọc đuôi /z/; các từ còn lại tận cùng âm vô thanh (/f/, /k/, /t/) nên đọc /s/."}, {"id": "d1-9", "part": 1, "num": "9", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. wh<u>ea</u>t   B. spr<u>ea</u>d   C. dis<u>ea</u>se   D. r<u>ea</u>son", "opts": ["wheat", "spread", "disease", "reason"], "ans": 1, "exp": "'spread' đọc /e/; wheat, disease, reason đọc /iː/."}, {"id": "d1-10", "part": 1, "num": "10", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. <u>ch</u>amber   B. ba<u>ch</u>elor   C. ma<u>ch</u>ine   D. <u>ch</u>allenge", "opts": ["chamber", "bachelor", "machine", "challenge"], "ans": 2, "exp": "'machine' đọc /ʃ/; chamber, bachelor, challenge đọc /tʃ/."}, {"id": "d1-11", "part": 1, "num": "11", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. ad<u>u</u>lt   B. s<u>u</u>ddenly   C. conj<u>u</u>nction   D. p<u>u</u>t", "opts": ["adult", "suddenly", "conjunction", "put"], "ans": 3, "exp": "'put' đọc /ʊ/; adult, suddenly, conjunction đọc /ʌ/."}, {"id": "d1-12", "part": 1, "num": "12", "skill": "Phát âm (u / ea / ch / -s,-es)", "diag": false, "q": "A. photo<u>s</u>   B. photograph<u>s</u>   C. make<u>s</u>   D. biscuit<u>s</u>", "opts": ["photos", "photographs", "makes", "biscuits"], "ans": 0, "exp": "'photos' đọc /z/; các từ còn lại đọc /s/."}, {"id": "d2-1", "part": 2, "num": "1", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": true, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["local", "because", "enjoy", "between"], "ans": 0, "exp": "'local' trọng âm 1 (/ˈləʊkl/); because, enjoy, between trọng âm 2."}, {"id": "d2-2", "part": 2, "num": "2", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": true, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["translate", "realize", "survey (v)", "observe"], "ans": 1, "exp": "'realize' trọng âm 1 (/ˈrɪəlaɪz/); translate, survey (động từ), observe trọng âm 2."}, {"id": "d2-3", "part": 2, "num": "3", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": true, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["Dangerous", "Interesting", "Beautiful", "Reliable"], "ans": 3, "exp": "'Reliable' trọng âm 2 (/rɪˈlaɪəbl/); Dangerous, Interesting, Beautiful trọng âm 1."}, {"id": "d2-4", "part": 2, "num": "4", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": true, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["Answer", "Audition", "Notice", "Forward"], "ans": 1, "exp": "'Audition' trọng âm 2 (/ɔːˈdɪʃn/, đuôi -tion nhấn trước nó); 3 từ còn lại trọng âm 1."}, {"id": "d2-5", "part": 2, "num": "5", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["teacher", "fashion", "garden", "machine"], "ans": 3, "exp": "'machine' trọng âm 2 (/məˈʃiːn/); teacher, fashion, garden trọng âm 1."}, {"id": "d2-6", "part": 2, "num": "6", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["ready", "polite", "forget", "severe"], "ans": 0, "exp": "'ready' trọng âm 1 (/ˈredi/); polite, forget, severe trọng âm 2."}, {"id": "d2-7", "part": 2, "num": "7", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["audition", "forward", "notice", "answer"], "ans": 0, "exp": "'audition' trọng âm 2; forward, notice, answer trọng âm 1."}, {"id": "d2-8", "part": 2, "num": "8", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["tropical", "favorite", "gorgeous", "gymnastics"], "ans": 3, "exp": "'gymnastics' trọng âm 2 (/dʒɪmˈnæstɪks/); tropical, favorite, gorgeous trọng âm 1."}, {"id": "d2-9", "part": 2, "num": "9", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["private", "package", "remote", "promise"], "ans": 2, "exp": "'remote' trọng âm 2 (/rɪˈməʊt/); private, package, promise trọng âm 1."}, {"id": "d2-10", "part": 2, "num": "10", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["recognise", "attendant", "tradition", "delicious"], "ans": 0, "exp": "'recognise' trọng âm 1 (/ˈrekəɡnaɪz/); attendant, tradition, delicious trọng âm 2."}, {"id": "d2-11", "part": 2, "num": "11", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["teacher", "fashion", "garden", "machine"], "ans": 3, "exp": "'machine' trọng âm 2; các từ còn lại trọng âm 1."}, {"id": "d2-12", "part": 2, "num": "12", "skill": "Trọng âm từ (2–3 âm tiết)", "diag": false, "q": "Chọn từ có vị trí trọng âm khác với 3 từ còn lại:", "opts": ["translate", "survey (v)", "realize", "observe"], "ans": 2, "exp": "'realize' trọng âm 1; translate, survey (v), observe trọng âm 2."}, {"id": "d3-1", "part": 3, "num": "1", "skill": "Giao tiếp tình huống", "diag": true, "q": "\"Why didn't John come?\" — \"He .......... forgotten.\"", "opts": ["may have", "likely", "may be", "probably"], "ans": 0, "exp": "Cấu trúc may have + V3/ed diễn tả suy đoán một việc có thể đã xảy ra trong quá khứ."}, {"id": "d3-2", "part": 3, "num": "2", "skill": "Giao tiếp tình huống", "diag": true, "q": "\"Have a good holiday!\" — \"..........\"", "opts": ["Yes, I like", "Yes, very much", "I think so", "Thanks, I will"], "ans": 3, "exp": "Đáp lại lời chúc kỳ nghỉ vui vẻ: 'Thanks, I will' (Cảm ơn, mình sẽ tận hưởng)."}, {"id": "d3-3", "part": 3, "num": "3", "skill": "Giao tiếp tình huống", "diag": false, "q": "Tom: \"The car of the future will probably run on water.\" — Mary: \"..........\"", "opts": ["Good job!", "Good idea!", "How fantastic!", "Well done!"], "ans": 2, "exp": "Bày tỏ sự ngạc nhiên thích thú trước một điều thú vị: 'How fantastic!' (Thật tuyệt vời!)."}, {"id": "d3-4", "part": 3, "num": "4", "skill": "Giao tiếp tình huống", "diag": true, "q": "Mary: \"Would you like some more tea?\" — Tom: \"..........\"", "opts": ["Not at all.", "Sorry, I have no idea", "I don't agree, I'm afraid", "Yes, please, thank you."], "ans": 3, "exp": "Nhận lời mời đồ uống lịch sự: 'Yes, please, thank you.'"}, {"id": "d3-5", "part": 3, "num": "5", "skill": "Giao tiếp tình huống", "diag": true, "q": "\"How do you do?\" — \"..........\"", "opts": ["I'm fine. Thank you.", "Happy to see you here.", "Not too bad. And you?", "How do you do?"], "ans": 3, "exp": "'How do you do?' là câu chào trang trọng khi mới gặp lần đầu, đáp lại bằng chính 'How do you do?'."}, {"id": "d3-6", "part": 3, "num": "6", "skill": "Giao tiếp tình huống", "diag": false, "q": "\"What's on the television tonight?\" — \"..........\"", "opts": ["A football match after the news", "At half past nine", "The film is good", "I will go to the cinema"], "ans": 0, "exp": "Hỏi tối nay trên TV có chương trình gì → trả lời tên chương trình: 'A football match after the news'."}, {"id": "d3-7", "part": 3, "num": "7", "skill": "Giao tiếp tình huống", "diag": false, "q": "\"What's on the television tonight?\" (câu 7) — \"..........\"", "opts": ["A football match after the news", "It's at half past nine", "The film is good", "I will go to the cinema"], "ans": 0, "exp": "Hỏi chương trình chiếu trên TV → 'A football match after the news'."}, {"id": "d3-8", "part": 3, "num": "8", "skill": "Giao tiếp tình huống", "diag": false, "q": "\"Why don't we recycle things such as bags, cans, and bottles?\" — \"..........\"", "opts": ["That's a good idea.", "That's a fine day.", "That's a trip.", "That's a reason."], "ans": 0, "exp": "Đáp lại câu đề nghị 'Why don't we...?' → 'That's a good idea.'"}, {"id": "d3-9", "part": 3, "num": "9", "skill": "Giao tiếp tình huống", "diag": false, "q": "\"..........\" — \"I'd like fried rice and egg rolls.\"", "opts": ["What is there for lunch?", "What can I get you today?", "Is there anything to eat", "What would you like to do?"], "ans": 1, "exp": "Câu gọi món 'I'd like...' khớp với câu hỏi phục vụ 'What can I get you today?'."}, {"id": "d3-10", "part": 3, "num": "10", "skill": "Giao tiếp tình huống", "diag": false, "q": "\"Sorry the boss is not here\" — \"..........?\"", "opts": ["Can I leave a message", "Can I speak to the manager, please", "I would like to leave a message", "Can I take a message"], "ans": 0, "exp": "Cuối câu đề có dấu hỏi chấm (?) và người gọi muốn nhắn lại cho sếp → 'Can I leave a message?'."}, {"id": "d4-1", "part": 4, "num": "1", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "Charles de Gaulle is one of .......... airports in the world.", "opts": ["busy", "busiest", "the busiest", "busier"], "ans": 2, "exp": "Cấu trúc so sánh nhất: one of + the + tính từ so sánh nhất + danh từ số nhiều."}, {"id": "d4-2", "part": 4, "num": "2", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "Her mum helps her ..... baby when she is away.", "opts": ["take care", "look up", "look into", "look after"], "ans": 3, "exp": "look after = take care of (chăm sóc, trông nom). 'take care' thiếu giới từ 'of'."}, {"id": "d4-3", "part": 4, "num": "3", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "If you .......... twins, imagine how much work that .......... be!", "opts": ["have / would", "have / will", "had / would", "had / will"], "ans": 2, "exp": "Câu điều kiện loại 2 (giả định không có thật ở hiện tại): If + S + V2/ed, S + would + V."}, {"id": "d4-4", "part": 4, "num": "4", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Fran thought the film was interesting, but I thought it was ..........", "opts": ["quite", "boring", "rude", "miserable"], "ans": 1, "exp": "Tương phản với 'interesting' (thú vị) là 'boring' (nhàm chán)."}, {"id": "d4-5", "part": 4, "num": "5", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "\"- .......... can I get there? - By bus.\"", "opts": ["Where", "How", "How often", "Who"], "ans": 1, "exp": "Trả lời phương tiện 'By bus' → hỏi cách thức bằng 'How'."}, {"id": "d4-6", "part": 4, "num": "6", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "Last night I .......... a lot of food, so I felt unwell.", "opts": ["ate", "eat", "eaten", "eats"], "ans": 0, "exp": "'Last night' là dấu hiệu thì quá khứ đơn → V2 của eat là 'ate'."}, {"id": "d4-7", "part": 4, "num": "7", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "A person who specializes in designing architectural interiors and their furnishings is called ..........", "opts": ["an interior designer", "a contractor", "an inventor", "an advisor"], "ans": 0, "exp": "Người thiết kế nội thất (interiors) gọi là 'an interior designer'."}, {"id": "d4-8", "part": 4, "num": "8", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Football is the world's .......... popular sport, with 1.6 billion global fans.", "opts": ["best", "more", "better", "most"], "ans": 3, "exp": "So sánh nhất với tính từ dài: the world's most popular."}, {"id": "d4-9", "part": 4, "num": "9", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "We .......... be there at 12.30 if our flight .......... on time.", "opts": ["will / is", "would / was", "will / was", "would / is"], "ans": 0, "exp": "Câu điều kiện loại 1 (có thể xảy ra): S + will + V if S + V(hiện tại đơn)."}, {"id": "d4-10", "part": 4, "num": "10", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "She .......... badminton to basketball.", "opts": ["wants", "dislikes", "likes", "prefers"], "ans": 3, "exp": "Cấu trúc 'prefer A to B' (thích A hơn B)."}, {"id": "d4-11", "part": 4, "num": "11", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "If someone is expecting a baby, we say they are ..........", "opts": ["widowed", "divorced", "pregnant", "married"], "ans": 2, "exp": "expecting a baby = pregnant (đang mang thai)."}, {"id": "d4-12", "part": 4, "num": "12", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "By using public transportation, cycling, and walking, we can lessen ..........", "opts": ["social problems", "water pollution", "air pollution", "community services"], "ans": 2, "exp": "Đi phương tiện công cộng, xe đạp, đi bộ giúp giảm ô nhiễm không khí (air pollution)."}, {"id": "d4-13", "part": 4, "num": "13", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Today is much .......... than yesterday.", "opts": ["cold", "coldest", "colder", "the most cold"], "ans": 2, "exp": "So sánh hơn với 'than' và nhấn mạnh bằng 'much': much colder than."}, {"id": "d4-14", "part": 4, "num": "14", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "What .......... you .......... tomorrow?", "opts": ["did – do", "do - do", "are - do", "are - doing"], "ans": 3, "exp": "Thì hiện tại tiếp diễn (are doing) diễn tả kế hoạch đã định trong tương lai gần (tomorrow)."}, {"id": "d4-15", "part": 4, "num": "15", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "This morning, he .......... bread and milk for breakfast.", "opts": ["was having", "had", "is having", "has"], "ans": 1, "exp": "Kể lại việc đã ăn sáng nay (this morning) → quá khứ đơn 'had'."}, {"id": "d4-16", "part": 4, "num": "16", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Good luck in the exam! .......... your best!", "opts": ["do", "make", "go", "take"], "ans": 0, "exp": "Cụm cố định: do your best (cố gắng hết sức)."}, {"id": "d4-17", "part": 4, "num": "17", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "The Smiths .......... dinner at present.", "opts": ["is having", "are having", "eat", "eats"], "ans": 1, "exp": "'The Smiths' chỉ cả gia đình (số nhiều) + 'at present' (hiện tại tiếp diễn) → are having."}, {"id": "d4-18", "part": 4, "num": "18", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Nam would like .......... a doctor when he grows up.", "opts": ["become", "is", "be", "to become"], "ans": 3, "exp": "Cấu trúc would like + to V: muốn làm gì."}, {"id": "d4-19", "part": 4, "num": "19", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "What .......... you .......... tomorrow? (câu 19)", "opts": ["did – do", "are - doing", "do - do", "are - do"], "ans": 1, "exp": "Hiện tại tiếp diễn chỉ dự định tương lai gần: are - doing."}, {"id": "d4-20", "part": 4, "num": "20", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "If you .......... twins, imagine how much work that .......... be! (câu 20)", "opts": ["have / will", "had / would", "have / would", "had / will"], "ans": 1, "exp": "Điều kiện loại 2: had / would."}, {"id": "d4-21", "part": 4, "num": "21", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "He .......... soccer to tennis.", "opts": ["prefers", "likes", "wants", "dislikes"], "ans": 0, "exp": "prefer A to B (thích bóng đá hơn quần vợt)."}, {"id": "d4-22", "part": 4, "num": "22", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Are you .......... of spiders?", "opts": ["scared", "scaring", "frightening", "boring"], "ans": 0, "exp": "be scared of + N: sợ cái gì."}, {"id": "d4-23", "part": 4, "num": "23", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Her mum helps her ...... baby when she is away. (câu 23)", "opts": ["look into", "take care", "look up", "look after"], "ans": 3, "exp": "look after = chăm sóc."}, {"id": "d4-24", "part": 4, "num": "24", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "I'm excited .......... my holiday.", "opts": ["on", "to", "for", "about"], "ans": 3, "exp": "be excited about + N/V-ing: hào hứng về điều gì."}, {"id": "d4-25", "part": 4, "num": "25", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Some people are so rude! You should always be .......... to others.", "opts": ["happy", "stupid", "polite", "interested"], "ans": 2, "exp": "Trái nghĩa với 'rude' (thô lỗ) là 'polite' (lịch sự)."}, {"id": "d4-26", "part": 4, "num": "26", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Charles de Gaulle is one of .......... airports in the world. (câu 26)", "opts": ["busy", "busier", "busiest", "the busiest"], "ans": 3, "exp": "one of + the + so sánh nhất + N số nhiều → the busiest."}, {"id": "d4-27", "part": 4, "num": "27", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Are you .......... of spiders? (câu 27)", "opts": ["scared", "scaring", "frightening", "boring"], "ans": 0, "exp": "be scared of = sợ."}, {"id": "d4-28", "part": 4, "num": "28", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "I think Penny .......... go to bed. She looks tired.", "opts": ["should", "doesn't have to", "must", "might"], "ans": 0, "exp": "Đưa ra lời khuyên nhẹ nhàng ('I think...'): should."}, {"id": "d4-29", "part": 4, "num": "29", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Last night I .......... a lot of food, so I felt unwell. (câu 29)", "opts": ["ate", "eaten", "eat", "eats"], "ans": 0, "exp": "Quá khứ đơn với 'Last night': ate."}, {"id": "d4-30", "part": 4, "num": "30", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "If you want to have information about booking a room in a hotel, you should phone the ........ for help.", "opts": ["reception", "manager", "receptionist", "accountant"], "ans": 2, "exp": "'receptionist' (nhân viên lễ tân) là người trực tiếp hỗ trợ đặt phòng (hoặc 'reception' là bộ phận lễ tân)."}, {"id": "d4-31", "part": 4, "num": "31", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Linda lives far away from her family so she calls them twice a month to .... the news.", "opts": ["catch", "catch in", "catch up", "catch into"], "ans": 2, "exp": "catch up (on the news): cập nhật tin tức, hỏi thăm tình hình."}, {"id": "d4-32", "part": 4, "num": "32", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "He usually .......... a bus to work.", "opts": ["takes", "gets", "goes", "puts"], "ans": 0, "exp": "Cụm cố định: take a bus (đi xe buýt)."}, {"id": "d4-33", "part": 4, "num": "33", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "I always .......... hello when I see her.", "opts": ["say", "speak", "talk", "tell"], "ans": 0, "exp": "Cụm cố định: say hello (nói lời chào)."}, {"id": "d4-34", "part": 4, "num": "34", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Don't be worried. The .......... will take your luggage to your room.", "opts": ["house keeper", "food runner", "cook assistant", "bellman"], "ans": 3, "exp": "'bellman' là nhân viên phục vụ mang hành lý lên phòng trong khách sạn."}, {"id": "d4-35", "part": 4, "num": "35", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "Fish were among the earliest forms of life. Fish .......... on earth for ages and ages.", "opts": ["existed", "are existing", "exist", "have existed"], "ans": 3, "exp": "'for ages and ages' (từ rất lâu đến nay) → thì hiện tại hoàn thành 'have existed'."}, {"id": "d4-36", "part": 4, "num": "36", "skill": "Ngữ pháp & Từ vựng", "diag": true, "q": "The current constitutional problem is .......... by the top legal minds in the country.", "opts": ["studying", "being studying", "being studied", "been studied"], "ans": 2, "exp": "Câu bị động thì hiện tại tiếp diễn: is + being + V3/ed ('being studied')."}, {"id": "d4-37", "part": 4, "num": "37", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "The professor told me that I was doing well, .......... my final grade was awful!", "opts": ["so", "therefore", "in spite of", "yet"], "ans": 3, "exp": "'yet' (= but, tuy nhiên) nối hai mệnh đề đối lập nghĩa."}, {"id": "d4-38", "part": 4, "num": "38", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "I must hurry. I want to get home .......... to see the football match on television.", "opts": ["on time", "in time", "by time", "at time"], "ans": 1, "exp": "in time to do sth: kịp giờ để làm gì (khác 'on time': đúng giờ quy định)."}, {"id": "d4-39", "part": 4, "num": "39", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "It's very noisy in the new neighbourhood; .........., we enjoy living there.", "opts": ["therefore", "but", "so", "however"], "ans": 3, "exp": "'however' (tuy nhiên) đứng sau dấu chấm phẩy và trước dấu phẩy để nối hai vế tương phản."}, {"id": "d4-40", "part": 4, "num": "40", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "An arrangement between the two couples ensured there was always someone to .......... the children.", "opts": ["take care", "keep up", "bring in", "look after"], "ans": 3, "exp": "look after the children = chăm sóc bọn trẻ ('take care' thiếu 'of')."}, {"id": "d4-41", "part": 4, "num": "41", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Please read the .......... carefully before you fill out the form.", "opts": ["instructions", "advices", "labels", "proposals"], "ans": 0, "exp": "instructions (hướng dẫn); 'advice' là danh từ không đếm được nên không có 'advices'."}, {"id": "d4-42a", "part": 4, "num": "42a", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "There is a greater .......... between New York and Tokyo than there is between New York and Washington D.C.", "opts": ["space", "length", "distance", "journey"], "ans": 2, "exp": "distance between A and B: khoảng cách địa lý giữa hai nơi."}, {"id": "d4-42b", "part": 4, "num": "42b", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "Old Trafford is a theatre of dreams where players and fans can find .......... and make dreams come true.", "opts": ["fairy", "fairy-tale glory", "glory", "tale"], "ans": 1, "exp": "Cụm từ 'fairy-tale glory' (vinh quang như cổ tích) kết hợp với 'theatre of dreams'."}, {"id": "d4-43", "part": 4, "num": "43", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "They canceled the concert because .......... tickets had been sold.", "opts": ["a few", "any", "a little", "little"], "ans": 0, "exp": "'tickets' là danh từ đếm được số nhiều trong câu khẳng định → chỉ có 'a few' đúng ngữ pháp (dù về nghĩa sát hơn là 'few')."}, {"id": "d4-44", "part": 4, "num": "44", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "He had a fantastic memory and gave the lecture ..........", "opts": ["simple", "quietly", "perfect", "perfectly"], "ans": 3, "exp": "Cần trạng từ bổ nghĩa cho động từ 'gave' hợp nghĩa với 'fantastic memory' → 'perfectly'."}, {"id": "d4-45", "part": 4, "num": "45", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "The Smiths .......... dinner at present. (câu 45)", "opts": ["is having", "are having", "eat", "eats"], "ans": 1, "exp": "The Smiths (số nhiều) + at present → are having."}, {"id": "d4-46", "part": 4, "num": "46", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "The person who designs a set for the theatre is called ..........", "opts": ["a theatre director", "a set designer", "a manager", "an editor"], "ans": 1, "exp": "Người thiết kế bối cảnh sân khấu là 'a set designer'."}, {"id": "d4-47", "part": 4, "num": "47", "skill": "Ngữ pháp & Từ vựng", "diag": false, "q": "The bicycle was moving so fast that its rider could not .......... an accident.", "opts": ["leave", "overtake", "miss", "avoid"], "ans": 3, "exp": "avoid an accident: tránh được một tai nạn."}, {"id": "d5-rw17", "part": 5, "num": "Redwoods 17", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "<b>THE TALLEST TREES (REDWOODS)</b><br>The tallest trees in the world are called redwoods and they grow in California. These trees can (16) .......... reach heights of around 91 metres. Among the enormous redwoods, one giant tree beats them all. This tree was discovered and measured in 2006. The National Park Service then <b>(17) ..........</b> that at 115.7 metres it was the tallest tree in the world. Now it is so famous that it even has a name “Hyperion”. In California there are other giant redwoods which are just a little shorter than Hyperion. The exact (18) .......... of many of these enormous trees is kept secret to prevent them from being (19) .......... A <b>(20) ..........</b> redwood tree lives for 500 to 700 years, although some have been found that are more than 2,000 years old.<br><i>(Ghi chú bản in gốc: câu 16, 19 thiếu đáp án in; câu 18 bị in nhầm nhóm đáp án của câu 17 nên web chỉ chấm câu 17 và 20.)</i>", "q": "Chỗ trống (17): The National Park Service then .......... that at 115.7 metres it was the tallest tree in the world.", "opts": ["answered", "announced", "told", "spoke"], "ans": 1, "exp": "'announce that...' = thông báo chính thức trước công chúng (chú ý 'tell' cần tân ngữ trực tiếp: tell someone that...)."}, {"id": "d5-rw20", "part": 5, "num": "Redwoods 20", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn Redwoods như trên)", "q": "Chỗ trống (20): A .......... redwood tree lives for 500 to 700 years...", "opts": ["typical", "familiar", "usual", "general"], "ans": 0, "exp": "'a typical redwood tree' = một cây gỗ đỏ điển hình / thông thường sống được 500–700 năm."}, {"id": "d5-rk1", "part": 5, "num": "Rockies 1", "skill": "Đọc điền từ (Cloze)", "diag": true, "passage": "<b>THE ROCKIES</b><br>The Rocky Mountains run almost the length of North America. They start in the North-west, but lie only a few hundred miles from the centre in more southern areas. Although the Rockies are smaller <b>(1) ..........</b> the Alps, they are no less wonderful. There are many roads across the Rockies, <b>(2) ..........</b> the best way to see them is to <b>(3) ..........</b> by train. You start from Vancouver, the most attractive of Canada's big cities. Standing with its feet in the water and its head in the mountains, this city <b>(4) ..........</b> its residents to ski on slopes just 15 minutes by car from the city centre. Thirty passenger trains a day used to <b>(5) ..........</b> off from Vancouver on the cross-continent railway. Now there are just three a week, but the ride is still a great adventure.", "q": "Chỗ trống (1): Although the Rockies are smaller .......... the Alps...", "opts": ["from", "to", "as", "than"], "ans": 3, "exp": "Cấu trúc so sánh hơn: smaller than (nhỏ hơn dãy Alps)."}, {"id": "d5-rk2", "part": 5, "num": "Rockies 2", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn THE ROCKIES như trên)", "q": "Chỗ trống (2): There are many roads across the Rockies, .......... the best way to see them is...", "opts": ["but", "because", "unless", "since"], "ans": 0, "exp": "Có nhiều đường bộ, NHƯNG (but) cách tốt nhất để ngắm cảnh là đi tàu hỏa."}, {"id": "d5-rk3", "part": 5, "num": "Rockies 3", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn THE ROCKIES như trên)", "q": "Chỗ trống (3): ...the best way to see them is to .......... by train.", "opts": ["drive", "travel", "ride", "pass"], "ans": 1, "exp": "travel by train = đi du lịch/di chuyển bằng tàu hỏa."}, {"id": "d5-rk4", "part": 5, "num": "Rockies 4", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn THE ROCKIES như trên)", "q": "Chỗ trống (4): ...this city .......... its residents to ski on slopes...", "opts": ["lets", "allows", "offers", "gives"], "ans": 1, "exp": "Cấu trúc: allow + O + to V (cho phép ai làm gì); 'let' không đi với 'to'."}, {"id": "d5-rk5", "part": 5, "num": "Rockies 5", "skill": "Đọc điền từ (Cloze)", "diag": true, "passage": "(Đoạn THE ROCKIES như trên)", "q": "Chỗ trống (5): Thirty passenger trains a day used to .......... off from Vancouver...", "opts": ["leave", "get", "take", "set"], "ans": 3, "exp": "Cụm động từ: set off = khởi hành, xuất phát."}, {"id": "d5-hn1", "part": 5, "num": "Honey 1", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "<b>HONEY</b><br>Honey is a sweet liquid made by bees. It consists of water and sugars. Bees may travel as <b>(1) ..........</b> as seventy-five thousand kilometers and visit over two million flowers to produce just half a kilo of honey. The color and flavor of honey depend on the type of flower visited. In <b>(2) ..........</b> there are more than three hundred varieties of honey. The lighter-colored ones are generally milder in flavor than darker honey. In ancient time, honey was the main sweet food, as sugar was very <b>(3) ..........</b> Honey was of great value to the ancient Egyptians, who used it as payment. Today, honey is produced and eaten in <b>(4) ..........</b> part of the world. Research suggests that it prevents tiredness and improves athletic performance. However, honey is not just food—it <b>(5) ..........</b> be taken for sore throats and is used in many skin and hair-care products.", "q": "Chỗ trống (1): Bees may travel as .......... as seventy-five thousand kilometers...", "opts": ["well", "long", "soon", "far"], "ans": 3, "exp": "as far as + khoảng cách: bay xa tới tận 75.000 km."}, {"id": "d5-hn2", "part": 5, "num": "Honey 2", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn HONEY như trên)", "q": "Chỗ trống (2): In .......... there are more than three hundred varieties of honey.", "opts": ["case", "order", "fact", "place"], "ans": 2, "exp": "Cụm từ nối: In fact = Thực tế là."}, {"id": "d5-hn3", "part": 5, "num": "Honey 3", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn HONEY như trên)", "q": "Chỗ trống (3): ...honey was the main sweet food, as sugar was very ..........", "opts": ["distant", "rare", "small", "slim"], "ans": 1, "exp": "Thời cổ đại đường rất hiếm ('rare') nên mật ong là chất tạo ngọt chính."}, {"id": "d5-hn4", "part": 5, "num": "Honey 4", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn HONEY như trên)", "q": "Chỗ trống (4): Today, honey is produced and eaten in .......... part of the world.", "opts": ["all", "some", "most", "every"], "ans": 3, "exp": "'part' là danh từ số ít nên dùng 'every part of the world' (mọi nơi trên thế giới)."}, {"id": "d5-hn5", "part": 5, "num": "Honey 5", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn HONEY như trên)", "q": "Chỗ trống (5): ...it .......... be taken for sore throats...", "opts": ["shall", "need", "can", "ought"], "ans": 2, "exp": "it can be taken: mật ong có thể được dùng để chữa đau họng."}, {"id": "d5-wh1", "part": 5, "num": "Whales 1", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "<b>WHALES</b><br>Most people are fascinated with whales and would long to see one up close. Whales are mammals. Like man, they <b>(1) ..........</b> in air so they must come to the surface at regular intervals. They also give birth to their young alive. The young calf stays with its mother for over a year, feeding on the milk produced by its mother. Whales vary in <b>(2) ..........</b>, from nine-metre whale to the thirty-metre blue whale that often weighs as much as 150 tonnes.<br>Man first hunted whales for the oil in their blubber, a thick layer of fat <b>(3) ..........</b> keeps them warm. This oil was used as fuel, for example, in the lighting of candles. It was also vital in illuminating homes and businesses in the 19th century. Whale oil was also used as a lubricant for the machines in factories <b>(4) ..........</b> the Industrial Revolution. Today, whale oil is used for making margarine and for softening leather. The poorer quality meat is made into animal food. Wildlife experts say that whales are in <b>(5) ..........</b> of extinction if the hunt for whales continues.", "q": "Chỗ trống (1): Like man, they .......... in air...", "opts": ["drink", "breathe", "laugh", "jump"], "ans": 1, "exp": "breathe in air: hít thở không khí."}, {"id": "d5-wh2", "part": 5, "num": "Whales 2", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn WHALES như trên)", "q": "Chỗ trống (2): Whales vary in .........., from nine-metre whale to the thirty-metre blue whale...", "opts": ["shape", "colour", "size", "age"], "ans": 2, "exp": "9 mét đến 30 mét là sự khác nhau về kích thước → vary in size."}, {"id": "d5-wh3", "part": 5, "num": "Whales 3", "skill": "Đọc điền từ (Cloze)", "diag": true, "passage": "(Đoạn WHALES như trên)", "q": "Chỗ trống (3): ...a thick layer of fat .......... keeps them warm.", "opts": ["which", "who", "where", "when"], "ans": 0, "exp": "Đại từ quan hệ thay cho vật ('a thick layer of fat') làm chủ ngữ → 'which'."}, {"id": "d5-wh4", "part": 5, "num": "Whales 4", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn WHALES như trên)", "q": "Chỗ trống (4): ...machines in factories .......... the Industrial Revolution.", "opts": ["among", "about", "into", "during"], "ans": 3, "exp": "during the Industrial Revolution: trong suốt cuộc Cách mạng Công nghiệp."}, {"id": "d5-wh5", "part": 5, "num": "Whales 5", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn WHALES như trên)", "q": "Chỗ trống (5): ...whales are in .......... of extinction...", "opts": ["damage", "death", "danger", "injury"], "ans": 2, "exp": "Cụm cố định: be in danger of extinction (có nguy cơ tuyệt chủng)."}, {"id": "d5-pd13", "part": 5, "num": "Letter 13", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "<b>LETTER FROM PETER TO DAISY</b><br>Hi Daisy, How are you? I hope you're feeling OK. I know it's difficult when a couple have problems. I hope it doesn't lead to <b>(13) ..........</b> for your sister and her husband. My grandmother told me that she and her husband used to have problems when they were young, but <b>(14) ..........</b>, they figured everything out and have been happy together now for more than 40 years. I had a long talk with my grandmother last week. She told me that she <b>(15) ..........</b> to live on a farm when she was a teenager. She would get up early to milk the cows and feed the chickens. I asked her if she did that before going to school, and she said that she didn't go to school after she was 14. She left the city when her mother died, and she went to live with her <b>(16) ..........</b> and her two children. Then, later, she worked in a <b>(17) ..........</b>, where she learned to make things from clay which she sold in the market.", "q": "Question 13: I hope it doesn't lead to .......... for your sister and her husband.", "opts": ["marriage", "divorce", "relationship", "connection"], "ans": 1, "exp": "Cặp đôi gặp rắc rối → hy vọng không dẫn đến ly hôn (divorce)."}, {"id": "d5-pd14", "part": 5, "num": "Letter 14", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn thư Peter gửi Daisy như trên)", "q": "Question 14: ...but .........., they figured everything out and have been happy together...", "opts": ["after", "meanwhile", "eventually", "later"], "ans": 2, "exp": "eventually = cuối cùng thì họ cũng giải quyết được mọi chuyện."}, {"id": "d5-pd15", "part": 5, "num": "Letter 15", "skill": "Đọc điền từ (Cloze)", "diag": true, "passage": "(Đoạn thư Peter gửi Daisy như trên)", "q": "Question 15: She told me that she .......... to live on a farm when she was a teenager.", "opts": ["used", "would", "had", "did"], "ans": 0, "exp": "'used to + V' diễn tả thói quen/tình trạng trong quá khứ (chỉ có 'used' đi với 'to live' để chỉ nơi sống)."}, {"id": "d5-pd16", "part": 5, "num": "Letter 16", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn thư Peter gửi Daisy như trên)", "q": "Question 16: ...she went to live with her .......... and her two children.", "opts": ["aunt", "nephew", "relative", "uncle"], "ans": 0, "exp": "Phía sau có cụm 'and her two children' (chỉ phụ nữ) → 'aunt' (dì/cô)."}, {"id": "d5-pd17", "part": 5, "num": "Letter 17", "skill": "Đọc điền từ (Cloze)", "diag": false, "passage": "(Đoạn thư Peter gửi Daisy như trên)", "q": "Question 17: ...she worked in a .........., where she learned to make things from clay...", "opts": ["bakery", "grocery", "jewelry", "pottery"], "ans": 3, "exp": "Làm đồ từ đất sét (make things from clay) → xưởng gốm (pottery)."}, {"id": "d6-cr1", "part": 6, "num": "Crisps 1", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "<b>CRISPS</b><br>They are called “crisps” in the UK and “potato chips” in the US, and you can find them everywhere. But there weren't any crisps around in 1853 when George Crum worked as a chef in Saratoga Springs, New York State. “French-fried potatoes” were popular in restaurants, but they weren't like today's French fries. They were circles of potatoes, sliced and fried in oil, and ate them with a fork.<br>One day, a customer in George's restaurant thought his French fried potatoes were sliced too thickly, and sent them back to the kitchen. George made some nice thin ones, but the customer sent those back, too and asked for ever thinner ones. George decided to teach the fussy customer a lesson. He cut some very thin slices of potato, which became hard and crisp when he fried them - impossible to eat with a fork. He waited for an angry complaint, but the customer loved them. He ordered more, and other customers also asked for them. George called them “Saratoga Chips”, and when he opened his own restaurant a few years later, one of the main attractions was a bowl of crisps on every table. George never got a patent for his potato crisps - but others saw the opportunity to make a lot of money. In 1926, someone had the idea of putting crisps into wax paper bags, and gave us the “bags of crisps”. The first big successful brand of crisps was Lays, started by Hermann Lays in Nashville in 1932.", "q": "1. George Crum was ..........", "opts": ["the owner of a restaurant in Saratoga Springs", "a chef in a restaurant and also an inventor of the potato chip", "the person who had the idea of putting crisps into a wax paper bags", "the first person who created the brand of chips called Lays"], "ans": 1, "exp": "Đoạn 1–2: George Crum là đầu bếp tại một nhà hàng ở Saratoga Springs và là người phát minh ra món khoai tây lát giòn (potato chip)."}, {"id": "d6-cr2", "part": 6, "num": "Crisps 2", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn CRISPS như trên)", "q": "2. Crum invented the potato chip ..........", "opts": ["during his talk with the customer.", "after he opened his own restaurant.", "before he went to work for a restaurant in Saratoga Springs", "during his work in a restaurant in Saratoga Springs"], "ans": 3, "exp": "Ông tạo ra món này trong lúc làm đầu bếp tại một nhà hàng ở Saratoga Springs (sau đó vài năm mới mở nhà hàng riêng)."}, {"id": "d6-cc1", "part": 6, "num": "Coca 1", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": true, "passage": "<b>THE COCA-COLA CAN COLLECTOR</b><br>Davide Andreani, 44, from Pesaro in Italy, is a world-famous collector of Coca-Cola cans. In his house and garage, he has the largest collection of Coca-Cola cans in the world. He's been collecting the cans since he was 15, but his passion for them started when he was just five, and he was given his first can of Coke. He has now collected over 20,000 cans, and amazingly, each one is different. In 2013, Davide received the Guinness World Record award for the 'Largest Collection of Soft Drink Cans' and he still holds the title. His cans come from about 90 countries—but not Cuba and North Korea—the only two countries where Coca-Cola isn't sold.", "q": "1. How many cans does Davide have in his collection?", "opts": ["Over 20,000 cans", "Over 50,000 cans", "Over 90,000 cans", "Over 10,000 cans"], "ans": 0, "exp": "Bài viết nêu rõ: 'He has now collected over 20,000 cans'."}, {"id": "d6-cc2", "part": 6, "num": "Coca 2", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn THE COCA-COLA CAN COLLECTOR như trên)", "q": "2. Which two countries are mentioned where Coca-Cola isn't sold?", "opts": ["Italy and Germany", "Cuba and North Korea", "Canada and Japan", "Germany and Cuba"], "ans": 1, "exp": "Câu cuối đoạn 1: 'not Cuba and North Korea—the only two countries where Coca-Cola isn't sold.'"}, {"id": "d6-bb1", "part": 6, "num": "Barbie 1", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "<b>TWO BARBIE DOLL COLLECTORS</b><br>There are over 100,000 Barbie doll collectors worldwide, but Bettina Dorfman, 58, from Düsseldorf, Germany has the world's largest collection – over 17,000 dolls, worth nearly $300,000! She has been collecting them since she was ten, when she was given a Barbie during a stay in hospital. She has Barbies all over her house and has a special room, called ‘Barbie's Kingdom’ for her favourite Barbies, including an original one from 1959 – the year Barbie was ‘born’ at the International Toy Fair in New York.<br>And Barbie collectors aren't all girls. Jian Yang, 33, from Singapore, has over 6,000 dolls. His interest began when he was a little boy and wasn't allowed to have one. His passion grew as he grew, and he started to collect them.", "q": "1. What year was the original Barbie doll released?", "opts": ["1959", "1950 (đề ghi nhầm AB 1950)", "1965", "1970"], "ans": 0, "exp": "Bài viết nêu: 'an original one from 1959 – the year Barbie was born'."}, {"id": "d6-bb2", "part": 6, "num": "Barbie 2", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn TWO BARBIE DOLL COLLECTORS như trên)", "q": "2. Why did Jian Yang start collecting Barbie dolls?", "opts": ["He found a rare Barbie doll in a store", "He wasn't allowed to have a doll as a child", "He was inspired by his mother", "He wanted to become a Barbie designer"], "ans": 1, "exp": "'His interest began when he was a little boy and wasn't allowed to have one.'"}, {"id": "d6-kd1", "part": 6, "num": "Kandimalal 1", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "<b>KANDIMALAL CRATER</b><br>Kandimalal is a large crater (miệng núi lửa) in the Kimberley region of Western Australia, 145 kilometres from the town of Halls Creek. Scientists say that Kandimalal was formed about 300,000 years ago when a ‘meteorite’ struck the earth.<br>Measuring some 880 metres across and about 60 metres deep, Kandimalal is the second largest meteorite crater in the world. The crater used to be 150 metres deeper, but it has since been filled with wind-blown sand from the Great Sandy Desert. Although the area is arid, rainfall collects in the centre of the crater, and this allows trees to grow there.<br>Kandimalal has long been a part of the dreaming of the local Djaru people. One of the stories says that a rainbow serpent slithered through the earth and came to the surface in the centre of the crater.<br>The first time Kandimalal was seen from above was in 1947 during an aerial survey of the region. The area around the crater became a national park in 1969 and has since become popular with tourists who have four-wheel drive vehicles.", "q": "1. Scientists believe that Kandimalal was formed by ..........", "opts": ["a volcano", "a ‘meteorite’", "heavy rainfall", "wind-blown sand"], "ans": 1, "exp": "Đoạn 1: 'Kandimalal was formed about 300,000 years ago when a meteorite struck the earth.'"}, {"id": "d6-kd2", "part": 6, "num": "Kandimalal 2", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn KANDIMALAL CRATER như trên)", "q": "2. According to the text, how do the trees in the crater get enough water?", "opts": ["The Djaru people look after the area.", "There is an underground river system.", "The tourists bring water into the crater.", "Rain gathers in the middle of the crater."], "ans": 3, "exp": "Đoạn 2: 'rainfall collects in the centre of the crater, and this allows trees to grow there.'"}, {"id": "d6-kd3", "part": 6, "num": "Kandimalal 3", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn KANDIMALAL CRATER như trên)", "q": "3. According to the text, what did the rainbow serpent do?", "opts": ["It fell into the crater.", "It filled the crater with sand.", "It came up through the crater.", "It slithered around outside the crater."], "ans": 2, "exp": "Đoạn 3: 'slithered through the earth and came to the surface in the centre of the crater.'"}, {"id": "d6-kd4", "part": 6, "num": "Kandimalal 4", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": true, "passage": "(Đoạn KANDIMALAL CRATER như trên)", "q": "4. In 1947, people saw a new view of Kandimalal ..........", "opts": ["by flying over it", "by climbing into it", "by walking around it", "by driving through it"], "ans": 0, "exp": "Đoạn 4: 'seen from above... during an aerial survey' (khảo sát từ trên không = bay qua)."}, {"id": "d6-kd5", "part": 6, "num": "Kandimalal 5", "skill": "Đọc hiểu (Trắc nghiệm)", "diag": false, "passage": "(Đoạn KANDIMALAL CRATER như trên)", "q": "5. What is the main purpose of the text?", "opts": ["to explain how to get to Kandimalal", "to provide information about Kandimalal", "to encourage tourists to visit Kandimalal", "to help protect the environment around Kandimalal"], "ans": 1, "exp": "Toàn bài giới thiệu tổng quan vị trí, nguồn gốc, kích thước và lịch sử của Kandimalal."}, {"id": "d7-am1", "part": 7, "num": "Adam Mudd 1", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": true, "passage": "<b>PASSAGE 1: ADAM MUDD – FROM SCHOOLBOY TO CYBER HACKER!</b><br>He was just 16 when, working alone in his bedroom at home, Adam Mudd created a computer programme – a virus called Titanium Stresser. At 18, he started selling the programme to cyber criminals worldwide and earned nearly £400,000. He caused chaos – websites crashed from Greenland to New Zealand, from Russia to Chile. All in all, because of Mudd, there were 1.7 million attacks on more than 650,000 victims.<br>Mudd comes from a comfortable home of the pretty village of Kings Langley, Hertfordshire, England. As well as selling the virus, he carried out nearly 600 attacks with it himself with the user name themuddfamily. Many of these attacks were on West Hurts College, where he was a student. Mudd explained these attacks by saying he was bullied at college and nobody helped him.", "q": "1. When Mudd was 16, he earned nearly £400,000 by selling his computer programme.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Năm 16 tuổi Mudd mới tạo ra phần mềm; đến năm 18 tuổi mới bắt đầu bán và kiếm gần £400,000."}, {"id": "d7-am2", "part": 7, "num": "Adam Mudd 2", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn ADAM MUDD như trên)", "q": "2. Because of being bullied at college without being helped by anybody, he decided to attack the network in West Hurts College, where he used to be a student.", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: Đoạn 2 xác nhận Mudd tấn công West Hurts College nơi anh từng học vì bị bắt nạt mà không ai giúp."}, {"id": "d7-nw1", "part": 7, "num": "Norwich 1", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "<b>PASSAGE 2: NORWICH</b><br>Norwich, the capital of the part of Britain known as East Anglia, has existed as a place to live for more than two thousand years. It began as a small village beside the River Wensum. At the time of the Norman invasion in 1066 it had grown to become one of the largest towns in England.<br>With two cathedrals and a mosque, Norwich has long been a popular centre for various religions. The first cathedral was built in 1095 and has recently celebrated its 900th anniversary, while Norwich itself had a year of celebration in 1994 to mark the 800th anniversary of the city receiving a Royal Charter. This allowed it to be called a city and to govern itself independently.<br>Today, in comparison with places like London or Manchester, Norwich is quite small, with a population of around 150,000, but in the 16th century Norwich was the second city of England. It continued to grow for the next 300 years and got richer and richer, becoming famous for having as many churches as there are weeks in the year and as many pubs as there are days in the year.<br>Nowadays, there are far fewer churches and pubs, but in 1964 the University of East Anglia was built in Norwich. With its fast-growing student population and its success as a modern commercial centre, the city now has a wide choice of entertainment.", "q": "Question 1: People have lived by the River Wensum for at least 2000 years.", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: 'has existed as a place to live for more than two thousand years. It began as a small village beside the River Wensum.'"}, {"id": "d7-nw2", "part": 7, "num": "Norwich 2", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn NORWICH như trên)", "q": "Question 2: In the 11th century, Norwich was a small village.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Năm 1066 (thế kỷ 11) Norwich đã phát triển thành một trong những thị trấn lớn nhất nước Anh ('one of the largest towns')."}, {"id": "d7-nw3", "part": 7, "num": "Norwich 3", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": true, "passage": "(Đoạn NORWICH như trên)", "q": "Question 3: Norwich has been a city since its first cathedral was built.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Nhà thờ đầu tiên xây năm 1095, còn Norwich chính thức thành thành phố (Royal Charter) sau đó 100 năm (kỷ niệm 800 năm vào 1994 → năm 1194)."}, {"id": "d7-nw4", "part": 7, "num": "Norwich 4", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn NORWICH như trên)", "q": "Question 4: There are more than 50 churches in Norwich.", "opts": ["True", "False", "Doesn't say"], "ans": 2, "exp": "Doesn't say: Trước kia có số nhà thờ bằng số tuần trong năm (52), nhưng hiện nay chỉ nói 'far fewer' (ít hơn nhiều) chứ không nói rõ con số trên hay dưới 50."}, {"id": "d7-nw5", "part": 7, "num": "Norwich 5", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn NORWICH như trên)", "q": "Question 5: The number of students in Norwich is increasing.", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: 'With its fast-growing student population' (lượng sinh viên tăng nhanh)."}, {"id": "d7-ln1", "part": 7, "num": "Lucy 1", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "<b>LUCY NICHOLLS CYCLE COURIER</b><br>Lucy has always loved cycling, so getting a job as a cycle courier seemed a good idea. A London courier cycles between 60 to 100 miles a day so you have to be fit. “I know I had to cycle a lot of miles, but I never expected to sometimes do 500 miles a week.” says Lucy. Lucy has had to go to hospital twice because of accidents with London 'cabbies' and there's no sick pay for couriers- you only earn when you ride.<br>During the winter a London cycle courier watches the weather forecast religiously and the weather becomes their life. “I had to spend a whole week's earnings on a good water proof coat, thermal gloves and a hat to keep warm” says Lucy.", "q": "1. Lucy has cycle 500 miles every week.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Bài nói 'sometimes do 500 miles a week' (thỉnh thoảng, không phải tuần nào cũng vậy)."}, {"id": "d7-ln2", "part": 7, "num": "Lucy 2", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn LUCY NICHOLLS như trên)", "q": "2. As a London courier cyclist, Lucy hasn't had an accident.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Lucy đã phải nhập viện 2 lần vì tai nạn ('go to hospital twice because of accidents')."}, {"id": "d7-ln3", "part": 7, "num": "Lucy 3", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn LUCY NICHOLLS như trên)", "q": "3. The taxi company have to pay her when she's off work.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: 'there's no sick pay for couriers - you only earn when you ride' (không có tiền nghỉ ốm)."}, {"id": "d7-ln4", "part": 7, "num": "Lucy 4", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn LUCY NICHOLLS như trên)", "q": "4. In winter, London courier cyclists should check the weather forecast every day.", "opts": ["True", "False", "Doesn't say"], "ans": 2, "exp": "Doesn't say: Bài chỉ nói họ xem dự báo thời tiết rất kỹ ('watches the weather forecast religiously'), không nói khuyên 'should check every day'."}, {"id": "d7-ln5", "part": 7, "num": "Lucy 5", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn LUCY NICHOLLS như trên)", "q": "5. Lucy has to spend USD 500 on warm clothes every week.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Cô chỉ tốn tiền lương cả một tuần để mua đồ ấm ('a whole week's earnings'), không phải $500 mỗi tuần."}, {"id": "d7-ml1", "part": 7, "num": "Mula 1", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "<b>PASSAGE 3: MULA, A WISE OLD MAN</b><br>Mula, a wise old man, was going through the woods when he noticed a man coming towards him. The man was carrying an unclean, old sack. Mula inquired as to why he appeared upset, and the man told him his story. He was alone since his wife had abandoned him, and he was also impoverished and homeless because he had lost his job and home. \"Everything I own is in this old sack\", remarked the man. \"My life is miserable\". And he left. Mula raced past the man after a few yards, seized his sack, and fled into the bushes. When he stopped crying, the man resumed walking slowly and regretfully. He noticed his sack. 'My sack!' he cried. He took it up, and everything inside was still intact! He was overjoyed and strolled merrily towards the city, singing as he went. The moral of the story is to appreciate what you have, regardless of how little it is!", "q": "Question 1. Mula, a wise old man, was going through the woods when he noticed a woman coming towards him.", "opts": ["True", "False", "Doesn't say"], "ans": 1, "exp": "False: Mula gặp một người đàn ông ('a man'), không phải phụ nữ ('a woman')."}, {"id": "d7-ml2", "part": 7, "num": "Mula 2", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn MULA như trên)", "q": "Question 2. Mula inquired as to why he appeared upset, and the man told him his story.", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: Khớp nguyên văn câu trong đoạn."}, {"id": "d7-ml3", "part": 7, "num": "Mula 3", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn MULA như trên)", "q": "Question 3. He was alone since his wife had left him, and he was also poor and homeless because he had lost his job and home.", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: 'abandoned' = left; 'impoverished' = poor."}, {"id": "d7-ml4", "part": 7, "num": "Mula 4", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn MULA như trên)", "q": "Question 4. He made a noise and sang himself.", "opts": ["True", "False", "Doesn't say"], "ans": 2, "exp": "Doesn't say: Bài chỉ nói anh ta khóc, reo lên 'My sack!' và hát khi đi về thành phố, không nhắc đến 'made a noise'."}, {"id": "d7-ml5", "part": 7, "num": "Mula 5", "skill": "Đọc hiểu (True / False / Doesn't say)", "diag": false, "passage": "(Đoạn MULA như trên)", "q": "Question 5. The moral of the story is appreciating what you have, however little!", "opts": ["True", "False", "Doesn't say"], "ans": 0, "exp": "True: 'regardless of how little it is' = 'however little'."}], "transform": [{"id": "d8-1", "num": "1", "diag": true, "skill": "Viết lại câu (Dạng 8)", "orig": "I have never visited this city before.", "prefix": "This is", "suffix": "I have visited this city.", "hint": "(Tối đa 3 từ)", "accept": ["the first time"], "exp": "Cấu trúc: This is the first time + S + have/has + V3/ed (Đây là lần đầu tiên...)."}, {"id": "d8-2", "num": "2", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "My friend has a habit of making a noise in the class.", "prefix": "My friend is always", "suffix": "in the class.", "hint": "(Tối đa 3 từ)", "accept": ["making a noise"], "exp": "be always + V-ing diễn tả thói quen lặp lại gây khó chịu."}, {"id": "d8-3", "num": "3", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "How long is it since you learnt Japanese?", "prefix": "When", "suffix": "learning Japanese?", "hint": "(Tối đa 3 từ)", "accept": ["did you start", "did you begin"], "exp": "How long is it since + S + V2/ed? = When did + S + start/begin + V-ing?"}, {"id": "d8-4", "num": "4", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "There will be my secretary to collect you on your arrival.", "prefix": "When you", "suffix": ", there will be my secretary to collect.", "hint": "(Tối đa 3 từ)", "accept": ["arrive"], "exp": "on your arrival (danh từ) = When you arrive (mệnh đề hiện tại đơn chỉ tương lai)."}, {"id": "d8-5", "num": "5", "diag": true, "skill": "Viết lại câu (Dạng 8)", "orig": "It has been six months since I met him.", "prefix": "I", "suffix": "for six months.", "hint": "(Tối đa 3 từ)", "accept": ["haven't met him", "have not met him"], "exp": "It has been + khoảng thời gian + since + S + V2 = S + haven't/hasn't + V3 + for + khoảng thời gian."}, {"id": "d8-6", "num": "6", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "You are too young to join the class.", "prefix": "You are", "suffix": "to join the class.", "hint": "(Tối đa 3 từ)", "accept": ["not old enough"], "exp": "too + adj + to V = not + adj (trái nghĩa) + enough + to V."}, {"id": "d8-7", "num": "7", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "She started working here three years ago and is still working here. (WORK)", "prefix": "She", "suffix": "here for three years.", "hint": "(Gợi ý: WORK)", "accept": ["has worked", "has been working"], "exp": "Bắt đầu trong quá khứ và vẫn tiếp tục đến hiện tại → Hiện tại hoàn thành / hoàn thành tiếp diễn."}, {"id": "d8-8", "num": "8", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "I haven't met my ex-teacher of Geography for years. (SINCE)", "prefix": "It's years", "suffix": "met my ex-teacher of Geography.", "hint": "(Gợi ý: SINCE)", "accept": ["since i last", "since i"], "exp": "It's + thời gian + since + S + (last) + V2/ed."}, {"id": "d8-9", "num": "9", "diag": true, "skill": "Viết lại câu (Dạng 8)", "orig": "The children broke the window. They live in the next street. (WHO)", "prefix": "The children", "suffix": "the next street broke the window.", "hint": "(Gợi ý: WHO)", "accept": ["who live in"], "exp": "Mệnh đề quan hệ chỉ người làm chủ ngữ: The children who live in the next street..."}, {"id": "d8-10", "num": "10", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "Football doesn't really interest me. (IN)", "prefix": "I'm not", "suffix": "football.", "hint": "(Gợi ý: IN)", "accept": ["really interested in", "interested in"], "exp": "be interested in = quan tâm/thích thú cái gì."}, {"id": "d8-11", "num": "11", "diag": true, "skill": "Viết lại câu (Dạng 8)", "orig": "It's so cold today that I can't work! (TOO)", "prefix": "It's", "suffix": "me to work today!", "hint": "(Gợi ý: TOO)", "accept": ["too cold for"], "exp": "so + adj + that + S + can't + V = too + adj + (for sb) + to V."}, {"id": "d8-12", "num": "12", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "I last saw her in 2021. (NOT/SEE)", "prefix": "I", "suffix": "her since 2021.", "hint": "(Gợi ý: NOT/SEE)", "accept": ["haven't seen", "have not seen"], "exp": "last + V2 + in [mốc] = haven't/hasn't + V3 + since [mốc]."}, {"id": "d8-13", "num": "13", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "Volleyball doesn't really interest me. (in)", "prefix": "I'm not", "suffix": "volleyball.", "hint": "(Gợi ý: in)", "accept": ["really interested in", "interested in"], "exp": "be interested in + danh từ/V-ing."}, {"id": "d8-14", "num": "14", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "I played chess almost every day when I was young. (used)", "prefix": "I", "suffix": "chess almost every day when I was young.", "hint": "(Gợi ý: used)", "accept": ["used to play"], "exp": "used to + V nguyên mẫu: thói quen trong quá khứ nay không còn."}, {"id": "d8-15", "num": "15", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "Did they give you a map of the area? (provide)", "prefix": "Did they", "suffix": "a map of the area?", "hint": "(Gợi ý: provide)", "accept": ["provide you with"], "exp": "give sb sth = provide sb with sth."}, {"id": "d8-16", "num": "16", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "After the play, they introduced us to all the actors. (we)", "prefix": "After the play,", "suffix": "to all actors.", "hint": "(Gợi ý: we)", "accept": ["we were introduced"], "exp": "Chuyển sang câu bị động thì quá khứ đơn: we were introduced."}, {"id": "d8-17", "num": "17", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "It's so hot today that I can't work! (too)", "prefix": "It's", "suffix": "me to work today!", "hint": "(Gợi ý: too)", "accept": ["too hot for"], "exp": "too + adj + for sb + to V."}, {"id": "d8-18", "num": "18", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "Peter said: \"Why don't you go to the booking office yourself?\" (about)", "prefix": "Peter said, \"", "suffix": "to the booking office yourself?\"", "hint": "(Gợi ý: about)", "accept": ["how about going", "what about going"], "exp": "Why don't you + V? = How/What about + V-ing?"}, {"id": "d8-19", "num": "19", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "They are married, and it happened two years ago. (have)", "prefix": "They", "suffix": "for two years.", "hint": "(Gợi ý: have)", "accept": ["have been married"], "exp": "Diễn tả trạng thái đã kết hôn kéo dài 2 năm đến hiện tại: have been married."}, {"id": "d8-25", "num": "25", "diag": false, "skill": "Viết lại câu (Dạng 8)", "orig": "What children like to do at Tet is to watch fireworks and dragon dance. (on)", "prefix": "Children are keen", "suffix": "fireworks and dragon dance.", "hint": "(Gợi ý: on)", "accept": ["on watching"], "exp": "be keen on + V-ing: thích thú làm gì."}], "writing": [{"id": "w1", "num": "Đề 1: Chương trình TV", "prompt": "This is part of a letter you receive from an English friend: \"I watched a very exciting show on TV yesterday evening. What TV programs have you enjoyed lately? How often do you watch television?\" Now write an email to answer your friend's questions (about 100 words).", "checklist": ["Lời chào thân mật (Hi / Dear...)", "Trả lời câu hỏi 1: Gần đây bạn thích chương trình TV nào (tên/thể loại + lý do)", "Trả lời câu hỏi 2: Tần suất bạn xem TV (how often)", "Lời kết thư tự nhiên (Best wishes / Write back soon, tên bạn)", "Độ dài khoảng 90–120 từ"], "sample": "Hi Alex,\n\nThanks for your email! It sounds like you had a great time watching that show last night.\n\nLately, I have really enjoyed watching travel documentaries and cooking competitions on television. My favorite program is MasterChef because it is both exciting and inspiring, and I can learn many new recipes from the contestants.\n\nTo be honest, I don't watch TV very often because I am quite busy with my university classes and homework. I usually spend about thirty minutes watching TV in the evening after dinner to relax, or a little longer on weekends with my family.\n\nWhat kind of shows do you usually watch?\n\nBest wishes,\nLinh"}, {"id": "w2", "num": "Đề 2: Nấu ăn & Mua thực phẩm", "prompt": "This is part of a letter you receive from an English penfriend: \"You are keen on cooking, aren't you? What meals do you like? Where do you buy your food from?\" Now write a letter answering your penfriend's questions (about 100 words).", "checklist": ["Lời chào thân mật", "Xác nhận bạn có thích nấu ăn không", "Trả lời: Những món ăn/bữa ăn bạn thích", "Trả lời: Bạn mua thực phẩm ở đâu (chợ/siêu thị + lý do)", "Lời kết thư & khoảng 90–120 từ"], "sample": "Dear Emma,\n\nIt's lovely to hear from you! Yes, you're right—I am really keen on cooking in my free time because it helps me relax and eat more healthily.\n\nI especially love making traditional Vietnamese meals such as pho, spring rolls, and stir-fried vegetables with beef. On weekends, I also enjoy trying simple pasta or grilled chicken dishes.\n\nI usually buy fresh vegetables, meat, and seafood from a local morning market near my house because the ingredients are always fresh and affordable. For dry goods, milk, or spices, I prefer shopping at a nearby supermarket.\n\nDo you enjoy cooking too? Write soon!\n\nLove,\nLinh"}, {"id": "w3", "num": "Đề 3: Ngôi nhà mới", "prompt": "This is part of a letter you received from one of your friends: \"Wow, you bought a new house. It's so great. Can you tell me more about the house? Where is it? What the neighbourhood is like? Does your house have classic or modern design? Have you moved in yet?\" Write a letter answering your friend's questions (about 100 words).", "checklist": ["Vị trí ngôi nhà (Where is it?)", "Khu dân cư xung quanh thế nào (Neighbourhood)", "Thiết kế cổ điển hay hiện đại (Classic or modern)", "Đã dọn vào ở chưa (Moved in yet?)", "Đủ chào hỏi, kết thư & ~100 từ"], "sample": "Hi Sam,\n\nThank you so much for your kind message! I am really excited about my new house and happy to tell you all about it.\n\nIt is located in a peaceful suburban area, about twenty minutes from the city center. The neighbourhood is very friendly, green, and safe, with a small park and several convenient shops nearby. The house has a modern design with large glass windows that let in plenty of natural light, plus a cozy living room and two bedrooms.\n\nWe haven't moved in yet because we are still buying some furniture, but we plan to move next weekend. You must come and visit us soon!\n\nBest,\nLinh"}, {"id": "w4", "num": "Đề 4: Âm nhạc", "prompt": "This is a part of an email you received from an England friend: \"I want to find out about music in your country. Are there many live concerts? What music do you like listening to?\" Now write a letter answering your English friend's questions (about 100 words).", "checklist": ["Lời chào", "Trả lời: Ở nước bạn có nhiều buổi hòa nhạc trực tiếp (live concerts) không", "Trả lời: Thể loại âm nhạc bạn thích nghe (và khi nào/vì sao)", "Lời kết & ~100 từ"], "sample": "Hi Oliver,\n\nI'm glad you're interested in music in Vietnam! Yes, there are quite a lot of live concerts here, especially in big cities like Hanoi and Ho Chi Minh City. Many local singers and international artists hold outdoor music festivals and acoustic nights every month, which are very popular with young people.\n\nPersonally, I love listening to pop ballads and indie music because their melodies are gentle and the lyrics are meaningful. I often listen to music while studying or riding the bus to relax after a stressful day.\n\nWhat kind of music are you into at the moment?\n\nWarmly,\nLinh"}, {"id": "w5", "num": "Đề 5: Giữ dáng & Khỏe mạnh", "prompt": "This is the part of an email you receive from your pen-friend: \"In your next letter, could you give me some advice? Tell me how you keep fit and healthy!\" Now write a letter answering your pen-friend's questions (about 100 words).", "checklist": ["Lời chào", "Đưa ra lời khuyên / chia sẻ cách bạn giữ dáng & khỏe mạnh (tập thể dục, ăn uống, ngủ nghỉ)", "Giọng văn thân thiện, khuyến khích", "Kết thư & ~100 từ"], "sample": "Dear Mia,\n\nGreat to hear from you! I would be happy to share a few simple habits that help me stay fit and healthy.\n\nFirst, I try to exercise for at least thirty minutes every day, usually by jogging in the park or doing yoga at home. Second, I pay attention to my diet by eating plenty of fresh vegetables, fruit, and drinking enough water while limiting fast food and sugary drinks. Finally, getting seven to eight hours of sleep each night keeps my mind fresh for studying.\n\nStart with small daily changes and you'll feel much better soon!\n\nTake care,\nLinh"}]};
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    const STORAGE_KEY = 'anh_de_cuong_linh_v1';
+
+    let state = {
+      diagMcq: {},
+      diagTrans: {},
+      diagSubmitted: false,
+      part: 1,
+      partMcq: {},
+      partTrans: {},
+      writingDrafts: {},
+      history: []
+    };
+
+    const el = {
+      tabs: [
+        document.getElementById('tab-diag'),
+        document.getElementById('tab-practice'),
+        document.getElementById('tab-tutor')
+      ],
+      panels: [
+        document.getElementById('panel-diag'),
+        document.getElementById('panel-practice'),
+        document.getElementById('panel-tutor')
+      ],
+      live: document.getElementById('live-status'),
+      diagWrap: document.getElementById('diag-questions-wrap'),
+      diagProgressBar: document.getElementById('diag-progress-bar'),
+      diagProgressLabel: document.getElementById('diag-progress-label'),
+      diagSubmit: document.getElementById('btn-diag-submit'),
+      diagReset: document.getElementById('btn-diag-reset'),
+      diagResultBox: document.getElementById('diag-result-box'),
+      diagOverallText: document.getElementById('diag-overall-text'),
+      diagSkillGrid: document.getElementById('diag-skill-grid'),
+      btnCopyDiagReport: document.getElementById('btn-copy-diag-report'),
+      diagCopyMsg: document.getElementById('diag-copy-msg'),
+      partBtns: Array.from(document.querySelectorAll('.part-btn')),
+      practiceStats: document.getElementById('practice-stats'),
+      practiceWrap: document.getElementById('practice-wrap'),
+      btnCopyPartReport: document.getElementById('btn-copy-part-report'),
+      btnResetPart: document.getElementById('btn-reset-part'),
+      tutorIncoming: document.getElementById('tutor-incoming-report'),
+      tutorTitle: document.getElementById('tutor-report-title'),
+      tutorMeta: document.getElementById('tutor-report-meta'),
+      tutorSkillGrid: document.getElementById('tutor-skill-grid'),
+      tutorAdvice: document.getElementById('tutor-advice-box'),
+      tutorWrongList: document.getElementById('tutor-wrong-list'),
+      tutorWritingBox: document.getElementById('tutor-writing-box'),
+      tutorWritingText: document.getElementById('tutor-writing-text'),
+      tutorHistoryList: document.getElementById('tutor-history-list'),
+      btnLoadLocal: document.getElementById('btn-load-local-summary'),
+      btnClearHistory: document.getElementById('btn-clear-history')
+    };
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    }
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = { ...state, ...JSON.parse(raw) };
+      } catch (_) {}
+    }
+    function announce(msg) {
+      el.live.textContent = '';
+      window.setTimeout(() => { el.live.textContent = msg; }, 30);
+    }
+    function normText(s) {
+      return (s || '').trim().toLowerCase().replace(/[.!?]+$/g, '').replace(/\s+/g, ' ');
+    }
+    function isTransCorrect(q, val) {
+      const n = normText(val);
+      return q.accept.some((a) => normText(a) === n);
+    }
+
+    function encodeReport(obj) {
+      const json = JSON.stringify(obj);
+      const bytes = new TextEncoder().encode(json);
+      let bin = '';
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+    function decodeReport(str) {
+      try {
+        let b64 = str.replace(/-/g, '+').replace(/_/g, '/');
+        while (b64.length % 4) b64 += '=';
+        const bin = atob(b64);
+        const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+        return JSON.parse(new TextDecoder().decode(bytes));
+      } catch (_) { return null; }
+    }
+
+    function switchTab(idx) {
+      el.tabs.forEach((t, i) => {
+        const sel = i === idx;
+        t.setAttribute('aria-selected', String(sel));
+        el.panels[i].hidden = !sel;
+        if (sel) el.panels[i].setAttribute('tabindex', '0');
+        else el.panels[i].removeAttribute('tabindex');
+      });
+    }
+
+    el.tabs.forEach((t, idx) => {
+      t.addEventListener('click', () => switchTab(idx));
+      t.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          const next = (idx + 1) % el.tabs.length;
+          el.tabs[next].focus();
+          switchTab(next);
+        } else if (e.key === 'ArrowLeft') {
+          const prev = (idx - 1 + el.tabs.length) % el.tabs.length;
+          el.tabs[prev].focus();
+          switchTab(prev);
+        }
+      });
+    });
+
+    // --- DIAGNOSTIC ---
+    const diagMcqs = BANK.mcq.filter((q) => q.diag);
+    const diagTrans = BANK.transform.filter((q) => q.diag);
+
+    function renderSkillBars(container, skills) {
+      container.innerHTML = '';
+      skills.forEach((s) => {
+        const pct = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+        const level = pct >= 80 ? 'is-ok' : pct >= 60 ? 'is-warn' : 'is-bad';
+        const label = pct >= 80 ? 'Vững' : pct >= 60 ? 'Chưa chắc' : 'Hổng – Cần ôn';
+        const card = document.createElement('div');
+        card.className = 'skill-card';
+        const head = document.createElement('div');
+        head.className = 'skill-head';
+        const nameSpan = document.createElement('span');
+        nameSpan.textContent = s.name;
+        const badge = document.createElement('span');
+        badge.className = `badge ${level}`;
+        badge.textContent = `${s.correct}/${s.total} (${pct}%) • ${label}`;
+        head.append(nameSpan, badge);
+        const prog = document.createElement('progress');
+        prog.className = level;
+        prog.max = s.total || 1;
+        prog.value = s.correct;
+        prog.setAttribute('aria-label', `${s.name}: ${pct}%`);
+        card.append(head, prog);
+        container.appendChild(card);
+      });
+    }
+
+    function buildDiagReportPayload() {
+      const skillsMap = {};
+      const wrongs = [];
+      let totalOk = 0;
+      const totalAll = diagMcqs.length + diagTrans.length;
+
+      diagMcqs.forEach((q) => {
+        if (!skillsMap[q.skill]) skillsMap[q.skill] = { name: q.skill, correct: 0, total: 0 };
+        skillsMap[q.skill].total += 1;
+        const chosen = state.diagMcq[q.id];
+        if (chosen === q.ans) {
+          skillsMap[q.skill].correct += 1;
+          totalOk += 1;
+        } else {
+          wrongs.push({
+            id: q.id,
+            skill: q.skill,
+            q: q.q.replace(/<[^>]+>/g, ''),
+            chosen: chosen !== undefined ? `${LETTERS[chosen]}. ${q.opts[chosen]}` : '(Chưa làm)',
+            correct: `${LETTERS[q.ans]}. ${q.opts[q.ans]}`,
+            exp: q.exp
+          });
+        }
+      });
+
+      diagTrans.forEach((q) => {
+        if (!skillsMap[q.skill]) skillsMap[q.skill] = { name: q.skill, correct: 0, total: 0 };
+        skillsMap[q.skill].total += 1;
+        const val = state.diagTrans[q.id] || '';
+        if (isTransCorrect(q, val)) {
+          skillsMap[q.skill].correct += 1;
+          totalOk += 1;
+        } else {
+          wrongs.push({
+            id: q.id,
+            skill: q.skill,
+            q: `${q.orig} → ${q.prefix} ___ ${q.suffix}`,
+            chosen: val.trim() || '(Chưa làm)',
+            correct: q.accept[0],
+            exp: q.exp
+          });
+        }
+      });
+
+      return {
+        title: 'Kết quả Bài Test Chẩn Đoán (28 câu)',
+        at: new Date().toLocaleString('vi-VN'),
+        score: totalOk,
+        total: totalAll,
+        skills: Object.values(skillsMap),
+        wrongs
+      };
+    }
+
+    function renderDiagnostic() {
+      const answeredCount = Object.keys(state.diagMcq).length +
+        Object.values(state.diagTrans).filter((v) => v && v.trim() !== '').length;
+      const totalAll = diagMcqs.length + diagTrans.length;
+      el.diagProgressBar.max = totalAll;
+      el.diagProgressBar.value = answeredCount;
+      el.diagProgressLabel.textContent = `Tiến độ bài chẩn đoán: ${answeredCount} / ${totalAll} câu`;
+
+      el.diagWrap.innerHTML = '';
+      let lastPassage = '';
+
+      diagMcqs.forEach((q, idx) => {
+        if (q.passage && q.passage !== lastPassage && !q.passage.startsWith('(Đoạn')) {
+          lastPassage = q.passage;
+          const pbox = document.createElement('div');
+          pbox.className = 'passage-box';
+          pbox.innerHTML = q.passage;
+          el.diagWrap.appendChild(pbox);
+        }
+
+        const card = document.createElement('article');
+        card.className = 'q-card';
+        const meta = document.createElement('div');
+        meta.className = 'q-meta';
+        meta.innerHTML = `<span>${q.skill}</span><span>Câu ${idx + 1} / ${totalAll}</span>`;
+        const p = document.createElement('p');
+        p.className = 'q-prompt';
+        p.innerHTML = q.q;
+
+        const optsDiv = document.createElement('div');
+        optsDiv.className = 'opts-grid';
+        const sel = state.diagMcq[q.id];
+
+        q.opts.forEach((optText, oIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'opt-btn';
+          btn.setAttribute('aria-pressed', String(sel === oIdx));
+          let badgeTxt = '';
+          if (state.diagSubmitted) {
+            btn.disabled = true;
+            if (oIdx === q.ans) {
+              btn.classList.add('is-correct');
+              badgeTxt = '✓ Đúng';
+            } else if (sel === oIdx) {
+              btn.classList.add('is-wrong');
+              badgeTxt = '✕ Sai';
+            }
+          } else if (sel === oIdx) {
+            btn.classList.add('is-selected');
+            badgeTxt = '● Đã chọn';
+          }
+
+          const lSpan = document.createElement('span');
+          lSpan.className = 'opt-letter';
+          lSpan.textContent = LETTERS[oIdx];
+          const bSpan = document.createElement('span');
+          bSpan.className = 'opt-body';
+          bSpan.textContent = optText;
+          btn.append(lSpan, bSpan);
+          if (badgeTxt) {
+            const sSpan = document.createElement('span');
+            sSpan.className = 'opt-state';
+            sSpan.textContent = badgeTxt;
+            btn.appendChild(sSpan);
+          }
+
+          btn.addEventListener('click', () => {
+            if (state.diagSubmitted) return;
+            state.diagMcq[q.id] = oIdx;
+            saveState();
+            renderDiagnostic();
+          });
+          optsDiv.appendChild(btn);
+        });
+
+        card.append(meta, p, optsDiv);
+        if (state.diagSubmitted) {
+          const exp = document.createElement('div');
+          const ok = sel === q.ans;
+          exp.className = `exp-box ${ok ? 'is-correct' : 'is-wrong'}`;
+          exp.innerHTML = `<strong>${ok ? '✓ Chính xác' : `✕ Đáp án đúng: ${LETTERS[q.ans]}`}</strong> — ${q.exp}`;
+          card.appendChild(exp);
+        }
+        el.diagWrap.appendChild(card);
+      });
+
+      diagTrans.forEach((q, idx) => {
+        const card = document.createElement('article');
+        card.className = 'q-card';
+        const meta = document.createElement('div');
+        meta.className = 'q-meta';
+        meta.innerHTML = `<span>${q.skill}</span><span>Câu ${diagMcqs.length + idx + 1} / ${totalAll}</span>`;
+        const p = document.createElement('p');
+        p.className = 'q-prompt';
+        p.textContent = `${q.orig} ${q.hint}`;
+
+        const row = document.createElement('div');
+        row.className = 'transform-row';
+        const preSpan = document.createElement('span');
+        preSpan.textContent = q.prefix;
+        const inp = document.createElement('input');
+        inp.type = 'text';
+        inp.className = 'transform-input';
+        inp.setAttribute('aria-label', `Điền phần còn thiếu cho câu: ${q.orig}`);
+        inp.value = state.diagTrans[q.id] || '';
+        inp.disabled = state.diagSubmitted;
+        inp.addEventListener('input', (e) => {
+          state.diagTrans[q.id] = e.target.value;
+          saveState();
+          const c = Object.keys(state.diagMcq).length +
+            Object.values(state.diagTrans).filter((v) => v && v.trim() !== '').length;
+          el.diagProgressBar.value = c;
+          el.diagProgressLabel.textContent = `Tiến độ bài chẩn đoán: ${c} / ${totalAll} câu`;
+        });
+        const sufSpan = document.createElement('span');
+        sufSpan.textContent = q.suffix;
+        row.append(preSpan, inp, sufSpan);
+        card.append(meta, p, row);
+
+        if (state.diagSubmitted) {
+          const ok = isTransCorrect(q, state.diagTrans[q.id] || '');
+          const exp = document.createElement('div');
+          exp.className = `exp-box ${ok ? 'is-correct' : 'is-wrong'}`;
+          exp.innerHTML = `<strong>${ok ? '✓ Chính xác' : `✕ Đáp án chuẩn: ${q.accept[0]}`}</strong> — ${q.exp}`;
+          card.appendChild(exp);
+        }
+        el.diagWrap.appendChild(card);
+      });
+
+      if (state.diagSubmitted) {
+        const rep = buildDiagReportPayload();
+        el.diagResultBox.hidden = false;
+        const score10 = ((rep.score / rep.total) * 10).toFixed(1);
+        el.diagOverallText.textContent = `Tổng điểm chẩn đoán: ${rep.score} / ${rep.total} câu đúng (${score10} / 10)`;
+        renderSkillBars(el.diagSkillGrid, rep.skills);
+      } else {
+        el.diagResultBox.hidden = true;
+      }
+    }
+
+    el.diagSubmit.addEventListener('click', () => {
+      state.diagSubmitted = true;
+      const rep = buildDiagReportPayload();
+      state.history.unshift(rep);
+      state.history = state.history.slice(0, 20);
+      saveState();
+      renderDiagnostic();
+      renderTutorHistory();
+      el.diagResultBox.focus();
+      announce(`Đã chấm bài chẩn đoán: đạt ${rep.score} trên ${rep.total} câu.`);
+    });
+
+    el.diagReset.addEventListener('click', () => {
+      state.diagMcq = {};
+      state.diagTrans = {};
+      state.diagSubmitted = false;
+      el.diagCopyMsg.textContent = '';
+      saveState();
+      renderDiagnostic();
+      announce('Đã đặt lại bài test chẩn đoán.');
+    });
+
+    // --- PRACTICE BY PART 1-9 ---
+    function renderPractice() {
+      el.partBtns.forEach((b) => {
+        b.setAttribute('aria-pressed', String(Number(b.dataset.part) === state.part));
+      });
+      el.practiceWrap.innerHTML = '';
+
+      if (state.part <= 7) {
+        const list = BANK.mcq.filter((q) => q.part === state.part);
+        let answered = 0, okCount = 0;
+        list.forEach((q) => {
+          if (state.partMcq[q.id] !== undefined) {
+            answered += 1;
+            if (state.partMcq[q.id] === q.ans) okCount += 1;
+          }
+        });
+        el.practiceStats.textContent = `Dạng ${state.part}: đã làm ${answered} / ${list.length} • Đúng ${okCount} câu`;
+
+        let lastPassage = '';
+        list.forEach((q) => {
+          if (q.passage && q.passage !== lastPassage && !q.passage.startsWith('(Đoạn')) {
+            lastPassage = q.passage;
+            const pbox = document.createElement('div');
+            pbox.className = 'passage-box';
+            pbox.innerHTML = q.passage;
+            el.practiceWrap.appendChild(pbox);
+          }
+
+          const card = document.createElement('article');
+          card.className = 'q-card';
+          const meta = document.createElement('div');
+          meta.className = 'q-meta';
+          meta.innerHTML = `<span>Dạng ${state.part} • Câu ${q.num}</span><span>${q.skill}</span>`;
+          const p = document.createElement('p');
+          p.className = 'q-prompt';
+          p.innerHTML = q.q;
+
+          const optsDiv = document.createElement('div');
+          optsDiv.className = 'opts-grid';
+          const sel = state.partMcq[q.id];
+          const revealed = sel !== undefined;
+
+          q.opts.forEach((optText, oIdx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'opt-btn';
+            btn.setAttribute('aria-pressed', String(sel === oIdx));
+            let badgeTxt = '';
+            if (revealed) {
+              btn.disabled = true;
+              if (oIdx === q.ans) {
+                btn.classList.add('is-correct');
+                badgeTxt = '✓ Đúng';
+              } else if (sel === oIdx) {
+                btn.classList.add('is-wrong');
+                badgeTxt = '✕ Sai';
+              }
+            }
+            const lSpan = document.createElement('span');
+            lSpan.className = 'opt-letter';
+            lSpan.textContent = LETTERS[oIdx];
+            const bSpan = document.createElement('span');
+            bSpan.className = 'opt-body';
+            bSpan.textContent = optText;
+            btn.append(lSpan, bSpan);
+            if (badgeTxt) {
+              const sSpan = document.createElement('span');
+              sSpan.className = 'opt-state';
+              sSpan.textContent = badgeTxt;
+              btn.appendChild(sSpan);
+            }
+            btn.addEventListener('click', () => {
+              if (state.partMcq[q.id] !== undefined) return;
+              state.partMcq[q.id] = oIdx;
+              saveState();
+              renderPractice();
+            });
+            optsDiv.appendChild(btn);
+          });
+
+          card.append(meta, p, optsDiv);
+          if (revealed) {
+            const ok = sel === q.ans;
+            const exp = document.createElement('div');
+            exp.className = `exp-box ${ok ? 'is-correct' : 'is-wrong'}`;
+            exp.innerHTML = `<strong>${ok ? '✓ Chính xác' : `✕ Đáp án đúng: ${LETTERS[q.ans]}`}</strong> — ${q.exp}`;
+            card.appendChild(exp);
+          }
+          el.practiceWrap.appendChild(card);
+        });
+      } else if (state.part === 8) {
+        let checked = 0, okCount = 0;
+        BANK.transform.forEach((q) => {
+          const entry = state.partTrans[q.id];
+          if (entry && entry.checked) {
+            checked += 1;
+            if (isTransCorrect(q, entry.val)) okCount += 1;
+          }
+        });
+        el.practiceStats.textContent = `Dạng 8: đã kiểm tra ${checked} / ${BANK.transform.length} • Đúng ${okCount} câu`;
+
+        BANK.transform.forEach((q) => {
+          const entry = state.partTrans[q.id] || { val: '', checked: false };
+          const card = document.createElement('article');
+          card.className = 'q-card';
+          const meta = document.createElement('div');
+          meta.className = 'q-meta';
+          meta.innerHTML = `<span>Dạng 8 • Câu ${q.num}</span><span>${q.hint}</span>`;
+          const p = document.createElement('p');
+          p.className = 'q-prompt';
+          p.textContent = q.orig;
+
+          const row = document.createElement('div');
+          row.className = 'transform-row';
+          const preSpan = document.createElement('span');
+          preSpan.textContent = q.prefix;
+          const inp = document.createElement('input');
+          inp.type = 'text';
+          inp.className = 'transform-input';
+          inp.setAttribute('aria-label', `Câu ${q.num}: ${q.orig}`);
+          inp.value = entry.val || '';
+          const sufSpan = document.createElement('span');
+          sufSpan.textContent = q.suffix;
+          const chkBtn = document.createElement('button');
+          chkBtn.type = 'button';
+          chkBtn.className = 'btn btn-primary';
+          chkBtn.textContent = 'Kiểm tra';
+
+          inp.addEventListener('input', (e) => {
+            state.partTrans[q.id] = { val: e.target.value, checked: false };
+            saveState();
+          });
+          chkBtn.addEventListener('click', () => {
+            state.partTrans[q.id] = { val: inp.value, checked: true };
+            saveState();
+            renderPractice();
+          });
+
+          row.append(preSpan, inp, sufSpan, chkBtn);
+          card.append(meta, p, row);
+
+          if (entry.checked) {
+            const ok = isTransCorrect(q, entry.val);
+            const exp = document.createElement('div');
+            exp.className = `exp-box ${ok ? 'is-correct' : 'is-wrong'}`;
+            exp.innerHTML = `<strong>${ok ? '✓ Chính xác' : `✕ Đáp án chuẩn: ${q.accept[0]}`}</strong> — ${q.exp}`;
+            card.appendChild(exp);
+          }
+          el.practiceWrap.appendChild(card);
+        });
+      } else {
+        // PART 9: WRITING
+        el.practiceStats.textContent = `Dạng 9: 5 đề viết thư / email (~100 từ)`;
+        BANK.writing.forEach((w) => {
+          const card = document.createElement('article');
+          card.className = 'q-card';
+          const h = document.createElement('h3');
+          h.textContent = w.num;
+          const p = document.createElement('p');
+          p.textContent = w.prompt;
+
+          const lbl = document.createElement('label');
+          lbl.setAttribute('for', `area-${w.id}`);
+          const draft = state.writingDrafts[w.id] || '';
+          const wc = draft.trim() ? draft.trim().split(/\s+/).length : 0;
+          lbl.textContent = `Bài làm của Linh (Hiện tại: ${wc} từ — mục tiêu 90–120 từ):`;
+
+          const ta = document.createElement('textarea');
+          ta.id = `area-${w.id}`;
+          ta.value = draft;
+          ta.addEventListener('input', (e) => {
+            state.writingDrafts[w.id] = e.target.value;
+            const n = e.target.value.trim() ? e.target.value.trim().split(/\s+/).length : 0;
+            lbl.textContent = `Bài làm của Linh (Hiện tại: ${n} từ — mục tiêu 90–120 từ):`;
+            saveState();
+          });
+
+          const clTitle = document.createElement('div');
+          clTitle.style.fontWeight = '700';
+          clTitle.style.marginTop = '0.6rem';
+          clTitle.textContent = 'Tiêu chí người kèm cần kiểm tra:';
+          const ul = document.createElement('ul');
+          ul.className = 'checklist';
+          w.checklist.forEach((c) => {
+            const li = document.createElement('li');
+            li.textContent = c;
+            ul.appendChild(li);
+          });
+
+          const det = document.createElement('details');
+          det.style.marginTop = '0.5rem';
+          const sum = document.createElement('summary');
+          sum.style.fontWeight = '700';
+          sum.style.cursor = 'pointer';
+          sum.textContent = 'Xem bài mẫu tham khảo (~100 từ)';
+          const pre = document.createElement('pre');
+          pre.className = 'sample-pre';
+          pre.textContent = w.sample;
+          det.append(sum, pre);
+
+          card.append(h, p, lbl, ta, clTitle, ul, det);
+          el.practiceWrap.appendChild(card);
+        });
+      }
+    }
+
+    el.partBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.part = Number(btn.dataset.part);
+        saveState();
+        renderPractice();
+      });
+    });
+
+    el.btnResetPart.addEventListener('click', () => {
+      if (state.part <= 7) {
+        BANK.mcq.filter((q) => q.part === state.part).forEach((q) => delete state.partMcq[q.id]);
+      } else if (state.part === 8) {
+        state.partTrans = {};
+      } else {
+        state.writingDrafts = {};
+      }
+      saveState();
+      renderPractice();
+      announce(`Đã đặt lại dữ liệu Dạng ${state.part}.`);
+    });
+
+    function copyTextReport(repObj, msgEl) {
+      const encoded = encodeReport(repObj);
+      const url = `${location.origin}${location.pathname}?report=${encoded}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+          if (msgEl) msgEl.textContent = '✓ Đã copy link báo cáo! Hãy dán gửi cho người kèm.';
+          announce('Đã copy link báo cáo.');
+        }).catch(() => {
+          prompt('Copy link báo cáo này gửi cho người kèm:', url);
+        });
+      } else {
+        prompt('Copy link báo cáo này gửi cho người kèm:', url);
+      }
+    }
+
+    el.btnCopyDiagReport.addEventListener('click', () => {
+      const rep = buildDiagReportPayload();
+      copyTextReport(rep, el.diagCopyMsg);
+    });
+
+    el.btnCopyPartReport.addEventListener('click', () => {
+      const wrongs = [];
+      let ok = 0, total = 0;
+      let writingSample = '';
+      if (state.part <= 7) {
+        const list = BANK.mcq.filter((q) => q.part === state.part);
+        total = list.length;
+        list.forEach((q) => {
+          const ch = state.partMcq[q.id];
+          if (ch === q.ans) ok += 1;
+          else if (ch !== undefined) {
+            wrongs.push({
+              id: q.id, skill: `Dạng ${state.part}`,
+              q: q.q.replace(/<[^>]+>/g, ''),
+              chosen: `${LETTERS[ch]}. ${q.opts[ch]}`,
+              correct: `${LETTERS[q.ans]}. ${q.opts[q.ans]}`,
+              exp: q.exp
+            });
+          }
+        });
+      } else if (state.part === 8) {
+        total = BANK.transform.length;
+        BANK.transform.forEach((q) => {
+          const entry = state.partTrans[q.id];
+          if (entry && isTransCorrect(q, entry.val)) ok += 1;
+          else if (entry && entry.val) {
+            wrongs.push({
+              id: q.id, skill: 'Dạng 8',
+              q: `${q.orig} → ${q.prefix} ___ ${q.suffix}`,
+              chosen: entry.val, correct: q.accept[0], exp: q.exp
+            });
+          }
+        });
+      } else {
+        total = 5;
+        writingSample = BANK.writing.map((w) => `[${w.num}]\n${state.writingDrafts[w.id] || '(Chưa viết)'}`).join('\n\n');
+      }
+
+      const rep = {
+        title: `Kết quả Luyện Dạng ${state.part}`,
+        at: new Date().toLocaleString('vi-VN'),
+        score: ok,
+        total,
+        skills: [{ name: `Dạng ${state.part}`, correct: ok, total }],
+        wrongs,
+        writing: writingSample
+      };
+      copyTextReport(rep, null);
+      alert(`Đã tạo link báo cáo Dạng ${state.part}! Nếu chưa tự copy, trình duyệt sẽ hiện hộp thoại copy.`);
+    });
+
+    // --- TUTOR VIEW ---
+    function showTutorReport(rep) {
+      el.tutorIncoming.hidden = false;
+      el.tutorTitle.textContent = rep.title || 'Báo cáo kết quả của Linh';
+      const pct = rep.total ? Math.round((rep.score / rep.total) * 100) : 0;
+      el.tutorMeta.textContent = `Thời gian nộp: ${rep.at} • Kết quả: ${rep.score} / ${rep.total} (${pct}%)`;
+      renderSkillBars(el.tutorSkillGrid, rep.skills || []);
+
+      const weak = (rep.skills || []).filter((s) => s.total && (s.correct / s.total) < 0.7).map((s) => s.name);
+      el.tutorAdvice.innerHTML = weak.length
+        ? `<strong>Gợi ý cho Người kèm:</strong> Linh đang yếu ở <strong>${weak.join(', ')}</strong>. Hãy mở Tab 2 (Luyện Đủ 9 Dạng) chọn đúng các mảng này để giải thích lại quy tắc và cho làm lại ngay.`
+        : `<strong>Đánh giá:</strong> Các kỹ năng trong bài này Linh đạt từ 70% trở lên — có thể chuyển sang ôn phần đọc hiểu sâu hơn hoặc luyện viết Dạng 9.`;
+
+      el.tutorWrongList.innerHTML = '';
+      if (!rep.wrongs || rep.wrongs.length === 0) {
+        const p = document.createElement('p');
+        p.textContent = 'Không có câu sai được ghi nhận trong báo cáo này.';
+        el.tutorWrongList.appendChild(p);
+      } else {
+        rep.wrongs.forEach((w) => {
+          const div = document.createElement('div');
+          div.className = 'q-card';
+          const meta = document.createElement('div');
+          meta.className = 'q-meta';
+          const s1 = document.createElement('span'); s1.textContent = w.skill || '';
+          const s2 = document.createElement('span'); s2.textContent = `Mã ${w.id || ''}`;
+          meta.append(s1, s2);
+          const pq = document.createElement('p');
+          pq.style.cssText = 'font-weight:700; margin:0 0 0.35rem;';
+          pq.textContent = w.q || '';
+          const pc = document.createElement('p');
+          pc.style.cssText = 'margin:0 0 0.25rem; color:var(--bad-text);';
+          pc.textContent = `✕ Linh chọn/gõ: ${w.chosen || ''}`;
+          const pok = document.createElement('p');
+          pok.style.cssText = 'margin:0 0 0.25rem; color:var(--ok-text);';
+          pok.textContent = `✓ Đáp án đúng: ${w.correct || ''}`;
+          const pex = document.createElement('p');
+          pex.style.cssText = 'margin:0; font-size:0.88rem; color:var(--text-muted);';
+          pex.textContent = w.exp || '';
+          div.append(meta, pq, pc, pok, pex);
+          el.tutorWrongList.appendChild(div);
+        });
+      }
+
+      if (rep.writing) {
+        el.tutorWritingBox.hidden = false;
+        el.tutorWritingText.textContent = rep.writing;
+      } else {
+        el.tutorWritingBox.hidden = true;
+      }
+    }
+
+    function renderTutorHistory() {
+      el.tutorHistoryList.innerHTML = '';
+      if (!state.history.length) {
+        const p = document.createElement('p');
+        p.style.color = 'var(--text-muted)';
+        p.textContent = 'Chưa có lịch sử nộp bài nào được lưu trên máy này.';
+        el.tutorHistoryList.appendChild(p);
+        return;
+      }
+      state.history.forEach((h, idx) => {
+        const card = document.createElement('div');
+        card.className = 'q-card';
+        card.style.display = 'flex';
+        card.style.flexWrap = 'wrap';
+        card.style.justifyContent = 'space-between';
+        card.style.alignItems = 'center';
+        card.style.gap = '0.5rem';
+        const info = document.createElement('div');
+        info.innerHTML = `<strong>${h.title}</strong><br><span style="font-size:0.86rem; color:var(--text-muted);">${h.at} • Đúng ${h.score}/${h.total}</span>`;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'btn';
+        btn.textContent = 'Xem chi tiết lỗi sai';
+        btn.addEventListener('click', () => showTutorReport(h));
+        card.append(info, btn);
+        el.tutorHistoryList.appendChild(card);
+      });
+    }
+
+    el.btnLoadLocal.addEventListener('click', () => {
+      const rep = buildDiagReportPayload();
+      showTutorReport(rep);
+    });
+
+    el.btnClearHistory.addEventListener('click', () => {
+      state.history = [];
+      saveState();
+      renderTutorHistory();
+      el.tutorIncoming.hidden = true;
+    });
+
+    // Init
+    loadState();
+    renderDiagnostic();
+    renderPractice();
+    renderTutorHistory();
+
+    // Check incoming ?report= URL param
+    const params = new URLSearchParams(window.location.search);
+    const repParam = params.get('report');
+    if (repParam) {
+      const decoded = decodeReport(repParam);
+      if (decoded) {
+        state.history.unshift(decoded);
+        state.history = state.history.slice(0, 20);
+        saveState();
+        renderTutorHistory();
+        showTutorReport(decoded);
+        switchTab(2);
+      }
+    }
+  </script>
+</body>
+</html>
